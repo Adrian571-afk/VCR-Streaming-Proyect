@@ -1,0 +1,402 @@
+/* Ajustes generales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202630;
+    background: #fff;
+    font-synthesis: none;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+}
+
+/* Distribución principal */
+.contenedor {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.presentacion {
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 48px;
+    background: linear-gradient(140deg, #7552cb, #5030a4 58%, #35206f);
+    color: #fff;
+    text-align: center;
+}
+
+.presentacion::before,
+.presentacion::after {
+    content: '';
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.presentacion::before {
+    width: 620px;
+    height: 620px;
+    top: 8%;
+    left: -24%;
+}
+
+.presentacion::after {
+    width: 440px;
+    height: 440px;
+    right: -19%;
+    bottom: -18%;
+    box-shadow: 0 0 0 34px rgba(255, 255, 255, .035),
+        0 0 0 68px rgba(255, 255, 255, .025);
+}
+
+.presentacion > * {
+    position: relative;
+    z-index: 1;
+}
+
+.logo {
+    display: block;
+    width: 230px;
+    height: 210px;
+    margin-bottom: 20px;
+    object-fit: contain;
+}
+
+h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.descripcion {
+    max-width: 360px;
+    margin-top: 14px;
+    color: #eee8ff;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Formulario de acceso */
+.acceso {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 56px;
+}
+
+#formulario-login {
+    width: 100%;
+}
+
+.encabezado-acceso {
+    margin-bottom: 26px;
+}
+
+.bienvenida {
+    color: #747b84;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.encabezado-acceso h2 {
+    margin-top: 5px;
+    color: #6844bd;
+    font-size: 30px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.ayuda-acceso {
+    margin-top: 8px;
+    color: #747b84;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.campo {
+    height: 58px;
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #cfd4dc;
+    background: #fff;
+}
+
+.campo:focus-within {
+    border-bottom: 2px solid #6844bd;
+}
+
+.campo-icono {
+    width: 48px;
+    color: #000;
+    font-size: 19px;
+    text-align: center;
+}
+
+.campo-icono svg {
+    width: 19px;
+    height: 19px;
+    vertical-align: middle;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.campo input {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #202630;
+    font: inherit;
+    font-size: 15px;
+}
+
+.campo input::placeholder {
+    color: #7c838d;
+    opacity: 1;
+}
+
+.mensaje {
+    min-height: 0;
+    margin-top: 0;
+    color: #a32638;
+    font-size: 13px;
+    text-align: center;
+}
+
+.mensaje:not(:empty) {
+    margin-top: 14px;
+}
+
+/* Botón y registro */
+.boton {
+    width: 100%;
+    height: 52px;
+    margin-top: 28px;
+    border: 0;
+    border-radius: 6px;
+    background: #6844bd;
+    color: #fff;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+.boton:hover {
+    background: #5030a4;
+}
+
+.boton:focus-visible,
+a:focus-visible {
+    outline: 2px solid #6844bd;
+    outline-offset: 3px;
+}
+
+.registro {
+    margin-top: 28px;
+    color: #747b84;
+    font-size: 14px;
+    text-align: center;
+}
+
+.registro a {
+    color: #6844bd;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* Adaptación para celular */
+@media (max-width: 760px) {
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .presentacion {
+        min-height: 42vh;
+        padding: 28px 20px;
+    }
+
+    .logo {
+        width: 150px;
+        height: 130px;
+        margin-bottom: 12px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .descripcion {
+        margin-top: 8px;
+        font-size: 14px;
+    }
+
+    .acceso {
+        min-height: 48vh;
+        padding: 32px 28px;
+    }
+}
+
+
+/*-----Registro-----*/
+
+.pagina-registro {
+    background: linear-gradient(145deg, #f6f3fc 0%, #ffffff 55%, #efe9fa 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 20px;
+}
+
+.contenedor-registro {
+    width: 100%;
+    max-width: 540px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.tarjeta-registro {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #e6e1f2;
+    border-radius: 14px;
+    padding: 40px 48px;
+    box-shadow: 0 14px 34px rgba(80, 48, 164, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.encabezado-registro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.logo-registro {
+    width: 115px;
+    height: 105px;
+    object-fit: contain;
+    margin-bottom: 12px;
+    padding: 10px;
+    border-radius: 20px;
+    background: linear-gradient(140deg, #7552cb, #5030a4 65%, #35206f);
+    box-shadow: 0 8px 18px rgba(80, 48, 164, 0.22);
+}
+
+.encabezado-registro h2 {
+    margin-top: 4px;
+    color: #6844bd;
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.formulario-centrado {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.campo select {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #202630;
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    padding-right: 12px;
+}
+
+.campo select:invalid {
+    color: #7c838d;
+}
+
+.campo select option {
+    color: #202630;
+    background: #fff;
+}
+
+.acciones-guardar {
+    display: flex;
+    justify-content: center;
+    margin-top: 28px;
+}
+
+.boton-guardar {
+    width: 210px;
+    margin-top: 0;
+}
+
+.pie-registro {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.boton-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    height: 44px;
+    padding: 0 22px;
+    border: 1.5px solid #6844bd;
+    border-radius: 6px;
+    background: #fff;
+    color: #6844bd;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+.boton-secundario:hover {
+    background: #6844bd;
+    color: #fff;
+}
+
+/* Responsivo para pantallas pequeñas */
+@media (max-width: 560px) {
+    .tarjeta-registro {
+        padding: 32px 24px;
+    }
+
+    .boton-guardar {
+        width: 100%;
+    }
+}
