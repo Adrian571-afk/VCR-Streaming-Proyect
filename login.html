@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | VCRStream</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <main class="contenedor">
+        <section class="presentacion" aria-labelledby="titulo">
+            <img
+                class="logo"
+                src="img/logo-axolotl.png"
+                alt="Ajolote con símbolo de código y nombre Axotl"
+            >
+            <h1 id="titulo">VCRStream</h1>
+            <p class="descripcion">
+                Tus películas y series favoritas, en un solo lugar.
+            </p>
+        </section>
+
+        <section class="acceso" aria-label="Acceso a VCRStream">
+            <div class="encabezado-acceso">
+                <p class="bienvenida">Bienvenido a</p>
+                <h2>VCRStream</h2>
+                <p class="ayuda-acceso">Inicia sesión para continuar.</p>
+            </div>
+
+            <form id="formulario-login" novalidate>
+                <label class="campo">
+                    <span class="campo-icono" aria-hidden="true">✉</span>
+                    <input
+                        id="correo"
+                        name="correo"
+                        type="email"
+                        placeholder="Correo electrónico"
+                        required
+                    >
+                </label>
+
+                <label class="campo">
+                    <span class="campo-icono" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12v11H6zM12 14v3"></path>
+                        </svg>
+                    </span>
+                    <input
+                        id="contrasena"
+                        name="contrasena"
+                        type="password"
+                        placeholder="Contraseña"
+                        required
+                    >
+                </label>
+
+                <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+                <button class="boton" type="submit">Iniciar sesión</button>
+            </form>
+
+            <p class="registro">
+                ¿No tienes una cuenta? <a href="registro.html">Regístrate</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="js/sha256.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
