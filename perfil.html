@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil | VCRStream</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/perfil.css">
+</head>
+<body class="pagina-perfil">
+    <main class="contenedor-perfil">
+        <section class="tarjeta-perfil" aria-labelledby="titulo-perfil">
+            <header class="encabezado-perfil">
+                <img
+                    class="logo-perfil"
+                    src="img/logo-axolotl.png"
+                    alt="Logo de VCRStream"
+                >
+                <p class="bienvenida">Tu cuenta en VCRStream</p>
+                <h1 id="titulo-perfil">Perfil de usuario</h1>
+            </header>
+
+            <dl class="datos-perfil">
+                <div class="dato-perfil">
+                    <dt>Nombre</dt>
+                    <dd id="nombreUsuario">Cargando...</dd>
+                </div>
+
+                <div class="dato-perfil">
+                    <dt>Correo</dt>
+                    <dd id="correoUsuario">Cargando...</dd>
+                </div>
+
+                <div class="dato-perfil">
+                    <dt>Rol</dt>
+                    <dd id="rolUsuario">Cargando...</dd>
+                </div>
+            </dl>
+
+            <button type="button" id="btnCerrarSesion" class="boton boton-cerrar-sesion">
+                Cerrar sesión
+            </button>
+        </section>
+    </main>
+
+    <script src="js/perfil.js"></script>
+</body>
+</html>

@@ -35,7 +35,7 @@ formulario.addEventListener('submit', function (evento) {
 
         if (usuario) {
             sessionStorage.setItem('usuario', JSON.stringify(usuario));
-            window.location.href = 'index.html';
+            window.location.href = 'perfil.html';
         } else {
             mensaje.innerText = 'El correo o la contraseña no son correctos.';
         }
