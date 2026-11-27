@@ -70,8 +70,8 @@ body {
 
 .logo {
     display: block;
-    width: 230px;
-    height: 210px;
+    width: 400px;
+    height: auto; 
     margin-bottom: 20px;
     object-fit: contain;
 }
@@ -306,7 +306,6 @@ a:focus-visible {
     width: 115px;
     height: 105px;
     object-fit: contain;
-    margin-bottom: 12px;
     padding: 10px;
     border-radius: 20px;
     background: linear-gradient(140deg, #7552cb, #5030a4 65%, #35206f);
