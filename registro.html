@@ -1,5 +1,77 @@
 <!DOCTYPE html>
 <html lang="es">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Registro | VCRStream</title></head>
-<body></body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | VCRStream</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="pagina-registro">
+    <main class="contenedor-registro">
+        <section class="tarjeta-registro" aria-labelledby="titulo-registro">
+            <div class="encabezado-registro">
+                <img
+                    class="logo-registro"
+                    src="img/logo-axolotl.png"
+                    alt="Logo Axotl VCRStream"
+                >
+                <p class="bienvenida">Únete a VCRStream</p>
+                <h2 id="titulo-registro">Registro</h2>
+            </div>
+
+            <form id="formRegistro" class="formulario-centrado">
+                <label class="campo">
+                    <span class="campo-icono" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <circle cx="12" cy="8" r="4"></circle>
+                            <path d="M5 20a7 7 0 0 1 14 0"></path>
+                        </svg>
+                    </span>
+                    <input type="text" id="nombre" placeholder="Nombre" required>
+                </label>
+
+                <label class="campo">
+                    <span class="campo-icono" aria-hidden="true">✉</span>
+                    <input type="email" id="correo" placeholder="Correo" required>
+                </label>
+
+                <label class="campo">
+                    <span class="campo-icono" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12v11H6zM12 14v3"></path>
+                        </svg>
+                    </span>
+                    <input type="password" id="contrasena" placeholder="Contraseña" required>
+                </label>
+
+                <label class="campo campo-select">
+                    <span class="campo-icono" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M12 2l7 4v6c0 5-3.5 9.5-7 10-3.5-.5-7-5-7-10V6l7-4z"></path>
+                        </svg>
+                    </span>
+                    <select id="rol" required>
+                        <option value="">Rol</option>
+                        <option value="Administrador">Administrador</option>
+                        <option value="Cliente">Cliente</option>
+                        <option value="Soporte">Soporte</option>
+                    </select>
+                </label>
+
+                <p id="estado" class="mensaje" role="status" aria-live="polite"></p>
+
+                <div class="acciones-guardar">
+                    <button type="submit" id="btnGuardar" class="boton boton-guardar">Guardar</button>
+                </div>
+            </form>
+        </section>
+
+        <div class="pie-registro">
+            <a href="login.html" id="volver" class="boton-secundario">Login</a>
+        </div>
+    </main>
+
+    <script src="js/sha256.js"></script>
+    <script src="js/registro.js"></script>
+</body>
 </html>

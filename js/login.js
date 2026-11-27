@@ -1,15 +1,15 @@
 //--- Datos de acceso
-let usuarios = JSON.parse(sessionStorage.getItem('usuarios'));
+let usuarios = JSON.parse(localStorage.getItem('usuarios')) || [];
 
-if (!usuarios) {
-    usuarios = [
-        {
-            acceso: {
-                usuario: 'demo@vcrstream.com',
-                contrasenia: sha256_digest('VCRstream123')
-            }
+if (!usuarios.some(u => u.acceso.correo === 'demo@vcrstream.com')) {
+    usuarios.push ({
+        nombre: 'Usuario Demo',
+        rol: 'Cliente',
+        acceso: {
+            correo: 'demo@vcrstream.com',
+            contrasenia: sha256_digest('VCRstream123')
         }
-    ];
+    });
 
     sessionStorage.setItem('usuarios', JSON.stringify(usuarios));
 }
@@ -23,19 +23,19 @@ formulario.addEventListener('submit', function (evento) {
     evento.preventDefault();
     mensaje.innerText = '';
 
-    const correo = document.getElementById('correo').value.trim();
-    const contrasena = document.getElementById('contrasena').value.trim();
-    usuarios = JSON.parse(sessionStorage.getItem('usuarios'));
+    const correo = document.getElementById('correo').value.trim().toLowerCase();
+    const contrasena = document.getElementById('contrasena').value;
+    usuarios = JSON.parse(localStorage.getItem('usuarios')) || [];
 
-    if (usuarios) {
+    if (usuarios.length > 0) {
         const usuario = usuarios.find(
-            elemento => elemento.acceso.usuario === correo &&
+            elemento => elemento.acceso.correo === correo &&
                 elemento.acceso.contrasenia === sha256_digest(contrasena)
         );
 
         if (usuario) {
             sessionStorage.setItem('usuario', JSON.stringify(usuario));
-            window.location.href = 'index.html';
+            window.location.href = 'perfil.html';
         } else {
             mensaje.innerText = 'El correo o la contraseña no son correctos.';
         }
