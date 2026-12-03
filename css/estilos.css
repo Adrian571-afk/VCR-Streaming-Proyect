@@ -525,6 +525,24 @@ body.pagina-perfil {
     transition: background-color 0.2s ease;
 }
 
+.pagina-perfil .boton-ir-tienda {
+    display: block;
+    width: min(100%, 300px);
+    margin: 24px auto 0;
+    padding: 13px 20px;
+    border: 1.5px solid #6841c2;
+    border-radius: 9px;
+    color: #6841c2;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+
+.pagina-perfil .boton-ir-tienda:hover {
+    background: #f4f0fc;
+}
+
 .pagina-perfil .boton-cerrar-sesion:hover {
     background: #5633a8;
 }

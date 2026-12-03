@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito | VCRStream</title>
+    <link rel="stylesheet" href="css/tienda.css">
+</head>
+<body>
+    <header class="barra-superior">
+        <a class="marca" href="tienda.html">
+            <img src="img/logo-axolotl.png" alt="" class="marca-logo">
+            <span>VCR<span class="marca-acento">Stream</span></span>
+        </a>
+        <nav class="navegacion">
+            <span id="usuario" class="saludo"></span>
+            <a class="enlace-perfil" href="perfil.html">Mi perfil</a>
+            <a class="enlace-carrito" href="tienda.html">← Seguir explorando</a>
+        </nav>
+    </header>
+
+    <main class="contenido pagina-carrito">
+        <section class="encabezado-carrito">
+            <p class="sobrelinea">TU SELECCIÓN</p>
+            <h1>Carrito <span id="cantidadArticulos" class="cantidad-articulos"></span></h1>
+            <p>Revisa tus rentas y compras antes de continuar.</p>
+        </section>
+
+        <div class="distribucion-carrito">
+            <section id="contenidoCarrito" class="lista-carrito" aria-live="polite"></section>
+            <aside class="resumen-carrito">
+                <h2>Resumen</h2>
+                <div class="fila-resumen"><span>Artículos</span><span id="resumenCantidad">0</span></div>
+                <div class="fila-resumen total-resumen"><span>Total simulado</span><strong id="totalCarrito">$0.00 MXN</strong></div>
+                <button id="checkoutBtn" class="boton boton-principal" type="button">Confirmar pedido de prueba</button>
+                <button id="vaciarBtn" class="boton boton-secundario" type="button">Vaciar carrito</button>
+                <p class="nota-carrito">Esta tienda es una demostración escolar. No se realiza ningún cobro.</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="pie-pagina">VCRStream · Cine para disfrutar a tu manera</footer>
+
+    <script src="js/carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f5f3fa;
+    background: #100e18;
+    font-synthesis: none;
+    --morado: #9a78ed;
+    --morado-oscuro: #7654cf;
+    --panel: #1b1826;
+    --texto-suave: #b8b3c5;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 12% 0%, #272039 0%, #100e18 48%);
+}
+
+a { color: inherit; }
+
+.barra-superior {
+    min-height: 76px;
+    padding: 12px max(24px, calc((100vw - 1240px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid rgba(255,255,255,.09);
+    background: rgba(16,14,24,.88);
+}
+
+.marca, .navegacion, .enlace-carrito {
+    display: flex;
+    align-items: center;
+}
+
+.marca {
+    gap: 10px;
+    font-size: 21px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.marca-logo { width: 43px; height: 43px; object-fit: contain; }
+.marca-acento { color: var(--morado); }
+.navegacion { gap: 22px; color: var(--texto-suave); font-size: 14px; }
+.navegacion a { text-decoration: none; }
+.navegacion a:hover { color: #fff; }
+.saludo { color: #fff; }
+
+.enlace-carrito {
+    gap: 8px;
+    padding: 10px 14px;
+    border: 1px solid #514766;
+    border-radius: 9px;
+}
+
+.contador {
+    min-width: 22px;
+    height: 22px;
+    padding: 3px 6px;
+    border-radius: 20px;
+    background: var(--morado);
+    color: #171020;
+    font-size: 12px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.contenido { width: min(1240px, calc(100% - 48px)); margin: 0 auto; }
+
+.bienvenida-tienda {
+    min-height: 270px;
+    margin: 34px 0 54px;
+    padding: 50px clamp(24px, 6vw, 78px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    border: 1px solid rgba(196,177,255,.18);
+    border-radius: 22px;
+    background: linear-gradient(115deg, rgba(83,58,137,.74), rgba(35,29,51,.72) 58%, rgba(27,24,38,.85));
+    box-shadow: 0 22px 70px rgba(0,0,0,.18);
+}
+
+.sobrelinea { color: #c0aaff; font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+.bienvenida-tienda h1, .encabezado-carrito h1 { margin-top: 14px; font-size: clamp(34px, 5vw, 54px); letter-spacing: -1.5px; }
+.bienvenida-tienda h1 span, .encabezado-carrito h1 span { color: var(--morado); }
+.bienvenida-tienda > p:last-child, .encabezado-carrito > p:last-child { margin-top: 13px; color: var(--texto-suave); line-height: 1.6; }
+
+.encabezado-catalogo { margin-bottom: 22px; display: flex; justify-content: space-between; align-items: end; gap: 24px; }
+.encabezado-catalogo h2 { margin-top: 8px; font-size: 28px; }
+.filtros { display: flex; gap: 10px; }
+.filtros input, .filtros select {
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid #413a50;
+    border-radius: 8px;
+    background: #1b1826;
+    color: #f5f3fa;
+    font: inherit;
+}
+.filtros input { width: 240px; }
+.filtros select { min-width: 170px; }
+.filtros input:focus, .filtros select:focus { outline: 2px solid var(--morado); outline-offset: 1px; }
+
+.estado-catalogo { min-height: 22px; margin-bottom: 14px; color: var(--texto-suave); font-size: 14px; }
+.rejilla-peliculas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.tarjeta-pelicula { overflow: hidden; display: flex; flex-direction: column; border: 1px solid #302a3d; border-radius: 13px; background: var(--panel); transition: transform .2s, border-color .2s; }
+.tarjeta-pelicula:hover { transform: translateY(-4px); border-color: #7660a9; }
+.poster-contenedor { position: relative; height: 330px; overflow: hidden; background: linear-gradient(145deg, #44365c, #211b2e 55%, #7256ae); }
+.poster { width: 100%; height: 100%; display: block; object-fit: cover; }
+.poster-fallback { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; color: #e5d9ff; font-size: 23px; font-weight: 700; text-align: center; }
+.datos-pelicula { flex: 1; padding: 16px; display: flex; flex-direction: column; }
+.datos-pelicula h3 { min-height: 40px; font-size: 17px; line-height: 1.25; }
+.meta-pelicula { margin-top: 7px; color: var(--texto-suave); font-size: 13px; }
+.descripcion-pelicula { min-height: 58px; margin-top: 12px; color: #c5c0ce; font-size: 13px; line-height: 1.5; }
+.acciones-pelicula { margin-top: auto; padding-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.boton { min-height: 42px; padding: 10px 12px; border: 0; border-radius: 7px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: background .2s, transform .2s; }
+.boton:hover { transform: translateY(-1px); }
+.boton-rentar { background: var(--morado-oscuro); color: #fff; }
+.boton-rentar:hover { background: #8765df; }
+.boton-comprar { border: 1px solid #665a7c; background: transparent; color: #eee8ff; }
+.boton-comprar:hover { background: #302941; }
+.pie-pagina { margin-top: 66px; padding: 24px; border-top: 1px solid rgba(255,255,255,.08); color: #938da0; font-size: 13px; text-align: center; }
+.solo-lectores { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+.pagina-carrito { padding-top: 54px; }
+.encabezado-carrito { margin-bottom: 32px; }
+.encabezado-carrito h1 { font-size: 40px; }
+.cantidad-articulos { color: var(--texto-suave) !important; font-size: 20px; letter-spacing: 0; }
+.distribucion-carrito { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(280px, .8fr); gap: 24px; align-items: start; }
+.lista-carrito, .resumen-carrito { border: 1px solid #302a3d; border-radius: 13px; background: var(--panel); }
+.lista-carrito { overflow: hidden; }
+.item-carrito { min-height: 150px; padding: 16px; display: grid; grid-template-columns: 82px minmax(0,1fr) auto; gap: 17px; align-items: center; border-bottom: 1px solid #353041; }
+.item-carrito:last-child { border-bottom: 0; }
+.item-carrito img { width: 82px; height: 116px; border-radius: 6px; background: #302941; object-fit: cover; }
+.item-carrito h3 { font-size: 16px; }
+.item-carrito p { margin-top: 8px; color: var(--texto-suave); font-size: 13px; }
+.etiqueta-tipo { display: inline-block; margin-top: 10px; padding: 5px 8px; border-radius: 20px; background: #342b48; color: #d1c0ff; font-size: 11px; }
+.controles-cantidad { display: flex; align-items: center; gap: 8px; }
+.controles-cantidad button, .boton-eliminar { border: 1px solid #514766; border-radius: 6px; background: transparent; color: #eee8ff; cursor: pointer; }
+.controles-cantidad button { width: 30px; height: 30px; }
+.boton-eliminar { margin-top: 8px; padding: 6px 8px; color: #ff9eac; font-size: 12px; }
+.resumen-carrito { padding: 23px; }
+.resumen-carrito h2 { margin-bottom: 22px; font-size: 20px; }
+.fila-resumen { padding: 13px 0; display: flex; justify-content: space-between; gap: 12px; color: var(--texto-suave); border-bottom: 1px solid #353041; }
+.total-resumen { color: #fff; border: 0; font-size: 15px; }
+.total-resumen strong { color: #d0bfff; }
+.boton-principal { width: 100%; margin-top: 14px; background: var(--morado-oscuro); color: #fff; }
+.boton-principal:hover { background: #8765df; }
+.boton-secundario { width: 100%; margin-top: 9px; border: 1px solid #514766; background: transparent; color: #eee8ff; }
+.nota-carrito { margin-top: 15px; color: #9892a4; font-size: 12px; line-height: 1.5; }
+.carrito-vacio { padding: 48px 24px; color: var(--texto-suave); text-align: center; }
+.carrito-vacio h2 { margin-bottom: 10px; color: #fff; }
+.carrito-vacio a { display: inline-block; margin-top: 16px; color: #c0aaff; }
+
+@media (max-width: 1000px) { .rejilla-peliculas { grid-template-columns: repeat(3, minmax(0,1fr)); } .poster-contenedor { height: 300px; } }
+@media (max-width: 720px) {
+    .barra-superior { padding: 12px 18px; }
+    .saludo, .enlace-perfil { display: none; }
+    .contenido { width: min(100% - 32px, 560px); }
+    .bienvenida-tienda { min-height: 225px; margin: 22px 0 38px; padding: 32px 24px; }
+    .encabezado-catalogo { align-items: stretch; flex-direction: column; }
+    .filtros { flex-direction: column; }
+    .filtros input, .filtros select { width: 100%; }
+    .rejilla-peliculas { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+    .poster-contenedor { height: clamp(190px, 56vw, 285px); }
+    .datos-pelicula { padding: 12px; }
+    .acciones-pelicula { grid-template-columns: 1fr; }
+    .distribucion-carrito { grid-template-columns: 1fr; }
+    .pagina-carrito { padding-top: 34px; }
+}
+@media (max-width: 390px) {
+    .rejilla-peliculas { grid-template-columns: 1fr; }
+    .poster-contenedor { height: 380px; }
+    .item-carrito { grid-template-columns: 60px minmax(0,1fr); gap: 12px; }
+    .item-carrito img { width: 60px; height: 86px; }
+    .controles-cantidad { grid-column: 2; }
+}

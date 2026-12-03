@@ -1,0 +1,14 @@
+{
+  "source": "demo",
+  "generatedAt": "",
+  "results": [
+    { "id": 27205, "title": "El origen", "release_date": "2010-07-15", "vote_average": 8.4, "genre_ids": [28, 878], "overview": "Un ladrón especializado en sueños recibe una misión casi imposible.", "poster_path": "/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg" },
+    { "id": 693134, "title": "Duna: Parte dos", "release_date": "2024-02-27", "vote_average": 8.2, "genre_ids": [878, 12], "overview": "Paul Atreides se une a los fremen en su viaje por Arrakis.", "poster_path": "/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" },
+    { "id": 569094, "title": "Spider-Man: A través del Spider-Verso", "release_date": "2023-05-31", "vote_average": 8.3, "genre_ids": [16, 28, 12], "overview": "Miles Morales cruza universos y encuentra nuevas versiones de Spider-Man.", "poster_path": "/8Vt6mWEReuyOf61Lnj5Xj704m8.jpg" },
+    { "id": 155, "title": "El caballero de la noche", "release_date": "2008-07-16", "vote_average": 8.5, "genre_ids": [28, 18], "overview": "Batman enfrenta a un enemigo que pone a prueba a toda Ciudad Gótica.", "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg" },
+    { "id": 109445, "title": "Frozen: Una aventura congelada", "release_date": "2013-11-20", "vote_average": 7.2, "genre_ids": [16, 12, 35], "overview": "Anna emprende una aventura para encontrar a su hermana Elsa.", "poster_path": "/kgwjIb2JDHRhNk13lmSXiClFjVk.jpg" },
+    { "id": 157336, "title": "Interestelar", "release_date": "2014-11-05", "vote_average": 8.4, "genre_ids": [12, 18, 878], "overview": "Un grupo de exploradores viaja más allá de esta galaxia.", "poster_path": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" },
+    { "id": 634649, "title": "Spider-Man: Sin camino a casa", "release_date": "2021-12-15", "vote_average": 8.0, "genre_ids": [28, 12, 878], "overview": "Peter Parker pide ayuda para recuperar su vida normal.", "poster_path": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" },
+    { "id": 550, "title": "El club de la pelea", "release_date": "1999-10-15", "vote_average": 8.4, "genre_ids": [18], "overview": "Un oficinista conoce a un vendedor de jabón y funda un club secreto.", "poster_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg" }
+  ]
+}

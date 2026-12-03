@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | VCRStream</title>
+    <link rel="stylesheet" href="css/tienda.css">
+</head>
+<body>
+    <header class="barra-superior">
+        <a class="marca" href="tienda.html">
+            <img src="img/logo-axolotl.png" alt="" class="marca-logo">
+            <span>VCR<span class="marca-acento">Stream</span></span>
+        </a>
+        <nav class="navegacion">
+            <span id="usuario" class="saludo"></span>
+            <a class="enlace-perfil" href="perfil.html">Mi perfil</a>
+            <a class="enlace-carrito" href="carrito.html" aria-label="Abrir carrito">
+                <span aria-hidden="true">▣</span> Carrito
+                <span id="contadorCarrito" class="contador">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <section class="bienvenida-tienda">
+            <p class="sobrelinea">TU PRÓXIMA NOCHE DE CINE EMPIEZA AQUÍ</p>
+            <h1>Historias para <span>quedarte</span>.</h1>
+            <p>Explora el catálogo y elige si quieres rentar o comprar tu película favorita.</p>
+        </section>
+
+        <section class="catalogo" aria-labelledby="titulo-catalogo">
+            <div class="encabezado-catalogo">
+                <div>
+                    <p class="sobrelinea">CATÁLOGO VCRSTREAM</p>
+                    <h2 id="titulo-catalogo">Encuentra tu película</h2>
+                </div>
+                <div class="filtros">
+                    <label class="solo-lectores" for="filtro">Buscar película</label>
+                    <input id="filtro" type="search" placeholder="Buscar por título...">
+                    <label class="solo-lectores" for="categoriaSelect">Filtrar por género</label>
+                    <select id="categoriaSelect">
+                        <option value="todos">Todos los géneros</option>
+                        <option value="28">Acción</option>
+                        <option value="12">Aventura</option>
+                        <option value="16">Animación</option>
+                        <option value="35">Comedia</option>
+                        <option value="18">Drama</option>
+                        <option value="878">Ciencia ficción</option>
+                        <option value="27">Terror</option>
+                    </select>
+                </div>
+            </div>
+
+            <p id="estadoCatalogo" class="estado-catalogo" role="status" aria-live="polite"></p>
+            <div id="productos" class="rejilla-peliculas"></div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        VCRStream · Cine para disfrutar a tu manera<br>
+        This product uses the TMDB API but is not endorsed or certified by TMDB.
+    </footer>
+
+    <script src="js/tienda.js"></script>
+</body>
+</html>

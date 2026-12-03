@@ -1,0 +1,43 @@
+name: Actualizar catálogo TMDB
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 12 * * 1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-catalogo
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v7
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Generar peliculas.json desde TMDB
+        run: node scripts/generar-catalogo.js
+        env:
+          TMDB_READ_ACCESS_TOKEN: ${{ secrets.TMDB_READ_ACCESS_TOKEN }}
+
+      - name: Guardar catálogo actualizado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add peliculas.json
+          if git diff --cached --quiet; then
+            echo "El catálogo no tuvo cambios."
+          else
+            git commit -m "Actualiza catálogo TMDB"
+            git push
+          fi
