@@ -1,14 +1,257 @@
 {
-  "source": "demo",
-  "generatedAt": "",
+  "source": "tmdb",
+  "generatedAt": "2026-12-03T02:31:53.279Z",
   "results": [
-    { "id": 27205, "title": "El origen", "release_date": "2010-07-15", "vote_average": 8.4, "genre_ids": [28, 878], "overview": "Un ladrón especializado en sueños recibe una misión casi imposible.", "poster_path": "/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg" },
-    { "id": 693134, "title": "Duna: Parte dos", "release_date": "2024-02-27", "vote_average": 8.2, "genre_ids": [878, 12], "overview": "Paul Atreides se une a los fremen en su viaje por Arrakis.", "poster_path": "/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" },
-    { "id": 569094, "title": "Spider-Man: A través del Spider-Verso", "release_date": "2023-05-31", "vote_average": 8.3, "genre_ids": [16, 28, 12], "overview": "Miles Morales cruza universos y encuentra nuevas versiones de Spider-Man.", "poster_path": "/8Vt6mWEReuyOf61Lnj5Xj704m8.jpg" },
-    { "id": 155, "title": "El caballero de la noche", "release_date": "2008-07-16", "vote_average": 8.5, "genre_ids": [28, 18], "overview": "Batman enfrenta a un enemigo que pone a prueba a toda Ciudad Gótica.", "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg" },
-    { "id": 109445, "title": "Frozen: Una aventura congelada", "release_date": "2013-11-20", "vote_average": 7.2, "genre_ids": [16, 12, 35], "overview": "Anna emprende una aventura para encontrar a su hermana Elsa.", "poster_path": "/kgwjIb2JDHRhNk13lmSXiClFjVk.jpg" },
-    { "id": 157336, "title": "Interestelar", "release_date": "2014-11-05", "vote_average": 8.4, "genre_ids": [12, 18, 878], "overview": "Un grupo de exploradores viaja más allá de esta galaxia.", "poster_path": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" },
-    { "id": 634649, "title": "Spider-Man: Sin camino a casa", "release_date": "2021-12-15", "vote_average": 8.0, "genre_ids": [28, 12, 878], "overview": "Peter Parker pide ayuda para recuperar su vida normal.", "poster_path": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" },
-    { "id": 550, "title": "El club de la pelea", "release_date": "1999-10-15", "vote_average": 8.4, "genre_ids": [18], "overview": "Un oficinista conoce a un vendedor de jabón y funda un club secreto.", "poster_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg" }
+    {
+      "id": 1300968,
+      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
+      "release_date": "2026-11-18",
+      "vote_average": 7.6,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "overview": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya cobertura transformará para siempre la forma en que Panem vive los Juegos.",
+      "poster_path": "/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg"
+    },
+    {
+      "id": 1003596,
+      "title": "Avengers: Doomsday",
+      "release_date": "2026-12-16",
+      "vote_average": 0,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "overview": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado.",
+      "poster_path": "/3A4IzhQHCzX5nuQParZp07F5rCT.jpg"
+    },
+    {
+      "id": 969681,
+      "title": "Spider-Man: Un nuevo día",
+      "release_date": "2026-07-29",
+      "vote_average": 8.445,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "overview": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado.",
+      "poster_path": "/fBFjaDWfNslvrs6bJjknmG27wOS.jpg"
+    },
+    {
+      "id": 1153576,
+      "title": "Street Fighter",
+      "release_date": "2026-10-13",
+      "vote_average": 6.418,
+      "genre_ids": [
+        28,
+        14
+      ],
+      "overview": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
+      "poster_path": "/rmTVgrYx06UuXirxQgDYYvJ8pwq.jpg"
+    },
+    {
+      "id": 1368337,
+      "title": "La Odisea",
+      "release_date": "2026-07-15",
+      "vote_average": 8.032,
+      "genre_ids": [
+        12,
+        28,
+        14
+      ],
+      "overview": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite.",
+      "poster_path": "/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg"
+    },
+    {
+      "id": 1263337,
+      "title": "El corazón de la bestia",
+      "release_date": "2026-09-23",
+      "vote_average": 7.935,
+      "genre_ids": [
+        12,
+        53
+      ],
+      "overview": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos.",
+      "poster_path": "/kVDHPDggier9ciMc8Xglinq1jWv.jpg"
+    },
+    {
+      "id": 1741617,
+      "title": "Hansel & Gretel's Halloween",
+      "release_date": "2026-08-01",
+      "vote_average": 6.7,
+      "genre_ids": [
+        27,
+        14
+      ],
+      "overview": "",
+      "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg"
+    },
+    {
+      "id": 1255833,
+      "title": "La caída de la ballena",
+      "release_date": "2026-10-14",
+      "vote_average": 7.049,
+      "genre_ids": [
+        53
+      ],
+      "overview": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, hasta que es tragado por una enorme ballena.",
+      "poster_path": "/5d8BZCZQaO3gCdP9JaA5B5qGFsH.jpg"
+    },
+    {
+      "id": 1765072,
+      "title": "Puedes verlo todo",
+      "release_date": "2026-10-16",
+      "vote_average": 8.427,
+      "genre_ids": [
+        99
+      ],
+      "overview": "Treinta y cuatro días antes de ser enviada a prisión, la infame Elizabeth Holmes, fundadora de Silicon Valley, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia el abismo.",
+      "poster_path": "/rIrr6Elak31uAw1UlxVC5iiY9jn.jpg"
+    },
+    {
+      "id": 1423191,
+      "title": "Resident Evil: Noche cero",
+      "release_date": "2026-09-16",
+      "vote_average": 7.525,
+      "genre_ids": [
+        27,
+        878,
+        12
+      ],
+      "overview": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
+      "poster_path": "/x0Sh6CnmHwWftPMQNalIFmb2io0.jpg"
+    },
+    {
+      "id": 1726,
+      "title": "Iron man - El hombre de hierro",
+      "release_date": "2008-04-30",
+      "vote_average": 7.668,
+      "genre_ids": [
+        28,
+        878,
+        12
+      ],
+      "overview": "El multimillonario fabricante de armas Tony Stark (Robert Downey Jr.) debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en “El hombre de hierro”, un héroe que se dedica a combatir el mal en todo el mundo",
+      "poster_path": "/bFj7XRg5avQDvuvWaag3IttjEAw.jpg"
+    },
+    {
+      "id": 1400940,
+      "title": "Clayface",
+      "release_date": "2026-10-19",
+      "vote_average": 7.442,
+      "genre_ids": [
+        27,
+        53,
+        878
+      ],
+      "overview": "Para mantener su relevancia como actor de películas clase B, Matt Hagen se inyecta una sustancia solo para descubrir que puede remodelar su rostro y su forma.",
+      "poster_path": "/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg"
+    },
+    {
+      "id": 1458300,
+      "title": "The Mosquito Bowl: Un partido en plena guerra",
+      "release_date": "2026-10-29",
+      "vote_average": 7.465,
+      "genre_ids": [
+        10752,
+        18
+      ],
+      "overview": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+      "poster_path": "/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg"
+    },
+    {
+      "id": 1280115,
+      "title": "El camino del pequeño guerrero",
+      "release_date": "2026-11-24",
+      "vote_average": 7.977,
+      "genre_ids": [
+        18
+      ],
+      "overview": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
+      "poster_path": "/90ZboGgICWBdAojHVXyVuMypeko.jpg"
+    },
+    {
+      "id": 1400837,
+      "title": "Madre siniestra",
+      "release_date": "2026-10-07",
+      "vote_average": 6.581,
+      "genre_ids": [
+        27
+      ],
+      "overview": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia.",
+      "poster_path": "/vnQtwToGRWTuHdLltq3hNdbXkii.jpg"
+    },
+    {
+      "id": 1538497,
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "release_date": "2026-11-25",
+      "vote_average": 6.506,
+      "genre_ids": [
+        16,
+        12,
+        14,
+        10751,
+        35
+      ],
+      "overview": "Billie, una adolescente impulsiva y poco convencional, descubre que posee poderes mágicos secretos; al liberarlos, se ve arrastrada a un viaje espectacular que la lleva más allá de los suburbios y la adentra en Hexe, un vasto reino de brujas. Obligada a unir fuerzas con su cautelosa madre, Alice, ambas desvelan secretos familiares que podrían cambiar para siempre el mundo de las brujas.",
+      "poster_path": "/tTt3P9jEL3VmQ6DKhq04AhlADYz.jpg"
+    },
+    {
+      "id": 1595124,
+      "title": "Hermanastras",
+      "release_date": "2026-11-20",
+      "vote_average": 7.2,
+      "genre_ids": [
+        16,
+        10751,
+        35,
+        12,
+        14
+      ],
+      "overview": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
+      "poster_path": "/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg"
+    },
+    {
+      "id": 1058424,
+      "title": "Hope: El primer impacto",
+      "release_date": "2026-07-15",
+      "vote_average": 6.912,
+      "genre_ids": [
+        878,
+        9648,
+        28
+      ],
+      "overview": "Tras un extraño hallazgo cerca de una aislada ciudad portuaria, los habitantes se ven envueltos en una desesperada lucha por la supervivencia.",
+      "poster_path": "/hHPIefotew38oJm3YCJPAzpi26c.jpg"
+    },
+    {
+      "id": 1480665,
+      "title": "Quasimodo, el alma de París",
+      "release_date": "2026-11-27",
+      "vote_average": 6.528,
+      "genre_ids": [
+        18
+      ],
+      "overview": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
+      "poster_path": "/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg"
+    },
+    {
+      "id": 801688,
+      "title": "కల్కి 2898-ఎ.డి",
+      "release_date": "2024-06-26",
+      "vote_average": 6.4,
+      "genre_ids": [
+        18,
+        28,
+        14,
+        878
+      ],
+      "overview": "",
+      "poster_path": "/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg"
+    }
   ]
 }
