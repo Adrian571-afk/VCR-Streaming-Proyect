@@ -1,0 +1,191 @@
+/*----- Administrador -----*/
+
+body.pagina-admin {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #f6f3fc 0%, #ffffff 55%, #efe9fa 100%);
+    color: #202630;
+    padding: 36px 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor-admin {
+    width: 100%;
+    max-width: 960px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Encabezado superior izquierdo */
+.encabezado-admin {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.marca-admin {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-admin {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    padding: 8px;
+    border-radius: 16px;
+    background: linear-gradient(140deg, #7552cb, #5030a4 65%, #35206f);
+    box-shadow: 0 8px 18px rgba(80, 48, 164, 0.22);
+}
+
+.marca-admin h1 {
+    color: #6844bd;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.saludo-admin {
+    color: #202630;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.saludo-admin span {
+    color: #6844bd;
+}
+
+/* Tarjeta y tabla de usuarios */
+.tarjeta-admin {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #e6e1f2;
+    border-radius: 16px;
+    padding: 32px 36px;
+    box-shadow: 0 14px 34px rgba(80, 48, 164, 0.08);
+}
+
+.tarjeta-admin h2 {
+    color: #6844bd;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-usuarios {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 15px;
+}
+
+.tabla-usuarios thead th {
+    padding: 14px 16px;
+    background-color: #efe9fa;
+    color: #5030a4;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid #d8ccf2;
+}
+
+.tabla-usuarios tbody td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #ece9f5;
+    color: #202630;
+}
+
+.tabla-usuarios tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tabla-usuarios tbody tr:hover {
+    background-color: #faf8ff;
+}
+
+.tabla-usuarios td:first-child {
+    font-weight: 700;
+    color: #6844bd;
+    width: 60px;
+}
+
+.badge-rol {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    background: #efe9fa;
+    color: #5030a4;
+}
+
+.mensaje-tabla-vacia {
+    text-align: center;
+    color: #747b84;
+    padding: 28px 14px !important;
+}
+
+/* Pie inferior izquierdo con botón logout */
+.pie-admin {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 4px;
+}
+
+.boton-logout-icono {
+    width: 48px;
+    height: 48px;
+    border: 1.5px solid #6844bd;
+    border-radius: 12px;
+    background: #fff;
+    color: #6844bd;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(80, 48, 164, 0.08);
+    transition: background-color 0.2s, color 0.2s, transform 0.15s;
+}
+
+.boton-logout-icono:hover {
+    background: #6844bd;
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.boton-logout-icono:focus-visible {
+    outline: 2px solid #6844bd;
+    outline-offset: 3px;
+}
+
+.boton-logout-icono .material-symbols-outlined {
+    font-size: 24px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    body.pagina-admin {
+        padding: 24px 16px;
+    }
+
+    .tarjeta-admin {
+        padding: 24px 18px;
+    }
+
+    .marca-admin h1 {
+        font-size: 26px;
+    }
+
+    .saludo-admin {
+        font-size: 17px;
+    }
+}
