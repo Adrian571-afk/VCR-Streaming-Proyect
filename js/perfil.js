@@ -14,6 +14,14 @@ if (!usuarioGuardado) {
 
         document.getElementById('rolUsuario').textContent =
             usuario.rol || 'No disponible';
+        
+        const rolNormalizado = String(usuario.rol || '').toLowerCase().trim();
+        const btnIrTienda = document.getElementById('btnIrTienda');
+
+        if (rolNormalizado === 'soporte' && btnIrTienda) {
+            btnIrTienda.remove();
+        }
+
     } catch (error) {
         sessionStorage.removeItem('usuario');
         window.location.replace('login.html');

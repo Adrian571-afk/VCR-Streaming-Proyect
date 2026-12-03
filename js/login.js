@@ -51,7 +51,7 @@ formulario.addEventListener('submit', function (evento) {
                     window.location.href = 'index.html';
                     break;
                 default:
-                    window.location.href = 'soporte.html';
+                    window.location.href = 'perfil.html';
             }
         } else {
             mensaje.innerText = 'El correo o la contraseña no son correctos.';
