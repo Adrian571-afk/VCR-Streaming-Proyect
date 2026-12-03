@@ -218,18 +218,6 @@ a {
     object-fit: cover;
 }
 
-.poster-fallback {
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    padding: 24px;
-    color: #e5d9ff;
-    font-size: 23px;
-    font-weight: 700;
-    text-align: center;
-}
-
 .datos-pelicula {
     flex: 1;
     padding: 16px;

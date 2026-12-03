@@ -84,9 +84,7 @@ function mostrarPeliculas(lista) {
 
         return `<article class="tarjeta-pelicula">
             <div class="poster-contenedor">
-                ${imagen ? `<img class="poster" src="${escaparHTML(imagen)}" alt="Portada de ${titulo}" loading="lazy" onerror="this.style.display='none'">` : ''}
-                <span class="poster-fallback">${titulo}</span>
-            </div>
+                ${imagen ? `<img class="poster" src="${escaparHTML(imagen)}" alt="Portada de ${titulo}" loading="lazy" onerror="this.style.display='none'">` : ''}            </div>
             <div class="datos-pelicula">
                 <h3>${titulo}</h3>
                 <p class="meta-pelicula">${escaparHTML((pelicula.release_date || '').slice(0, 4))} · ${obtenerNombreGenero(pelicula.genre_ids)} · ★ ${Number(pelicula.vote_average || 0).toFixed(1)}</p>

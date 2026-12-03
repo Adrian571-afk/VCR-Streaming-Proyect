@@ -9,30 +9,44 @@ if (!token) {
 }
 
 async function generarCatalogo() {
-    const parametros = new URLSearchParams({ language: 'es-MX', page: '1' });
-    const respuesta = await fetch(
-        'https://api.themoviedb.org/3/movie/popular?' + parametros.toString(),
-        {
-            headers: {
-                Authorization: 'Bearer ' + token,
-                accept: 'application/json'
+    const cantidadPaginas = 5;
+    const peliculas = [];
+
+    for (let pagina = 1; pagina <= cantidadPaginas; pagina++) {
+        const parametros = new URLSearchParams({
+            language: 'es-MX',
+            page: String(pagina)
+        });
+        const respuesta = await fetch(
+            'https://api.themoviedb.org/3/movie/popular?' + parametros.toString(),
+            {
+                headers: {
+                    Authorization: 'Bearer ' + token,
+                    accept: 'application/json'
+                }
             }
+        );
+
+        if (!respuesta.ok) {
+            throw new Error('TMDB respondió con estado HTTP ' + respuesta.status + ' en la página ' + pagina + '.');
         }
-    );
 
-    if (!respuesta.ok) {
-        throw new Error('TMDB respondió con estado HTTP ' + respuesta.status + '.');
-    }
+        const datos = await respuesta.json();
+        if (!Array.isArray(datos.results) || datos.results.length === 0) {
+            if (pagina === 1) {
+                throw new Error('TMDB no devolvió películas populares.');
+            }
+            break;
+        }
 
-    const datos = await respuesta.json();
-    if (!Array.isArray(datos.results) || datos.results.length === 0) {
-        throw new Error('TMDB no devolvió películas populares.');
+        peliculas.push(...datos.results);
+        if (pagina >= datos.total_pages) break;
     }
 
     const catalogo = {
         source: 'tmdb',
         generatedAt: new Date().toISOString(),
-        results: datos.results.map(pelicula => ({
+        results: peliculas.map(pelicula => ({
             id: pelicula.id,
             title: pelicula.title,
             release_date: pelicula.release_date,
