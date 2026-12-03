@@ -11,7 +11,7 @@ if (!usuarios.some(u => u.acceso.correo === 'demo@vcrstream.com')) {
         }
     });
 
-    sessionStorage.setItem('usuarios', JSON.stringify(usuarios));
+    localStorage.setItem('usuarios', JSON.stringify(usuarios));
 }
 
 //--- Elementos del formulario
@@ -34,8 +34,25 @@ formulario.addEventListener('submit', function (evento) {
         );
 
         if (usuario) {
-            sessionStorage.setItem('usuario', JSON.stringify(usuario));
-            window.location.href = 'perfil.html';
+            const sesionUsuario = {
+                nombre: usuario.nombre,
+                rol: usuario.rol,
+                acceso: {
+                    correo: usuario.acceso.correo
+                }
+            };
+            sessionStorage.setItem('usuario', JSON.stringify(sesionUsuario));
+            
+            switch (usuario.rol) {
+                case 'Administrador':
+                    window.location.href = 'admin.html';
+                    break;
+                case 'Cliente':
+                    window.location.href = 'index.html';
+                    break;
+                default:
+                    window.location.href = 'soporte.html';
+            }
         } else {
             mensaje.innerText = 'El correo o la contraseña no son correctos.';
         }
