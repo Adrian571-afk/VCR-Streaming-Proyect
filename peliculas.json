@@ -1,19 +1,17 @@
 {
   "source": "tmdb",
-  "generatedAt": "2026-12-03T02:48:42.138Z",
+  "generatedAt": "2026-12-08T00:58:56.489Z",
   "results": [
     {
-      "id": 1300968,
-      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
-      "release_date": "2026-11-18",
-      "vote_average": 7.6,
+      "id": 1301248,
+      "title": "2 Aile Arasında",
+      "release_date": "2026-12-03",
+      "vote_average": 8,
       "genre_ids": [
-        878,
-        28,
-        12
+        35
       ],
-      "overview": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya cobertura transformará para siempre la forma en que Panem vive los Juegos.",
-      "poster_path": "/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg"
+      "overview": "",
+      "poster_path": "/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
     },
     {
       "id": 1003596,
@@ -32,7 +30,7 @@
       "id": 969681,
       "title": "Spider-Man: Un nuevo día",
       "release_date": "2026-07-29",
-      "vote_average": 8.445,
+      "vote_average": 8.434,
       "genre_ids": [
         878,
         28,
@@ -42,107 +40,23 @@
       "poster_path": "/fBFjaDWfNslvrs6bJjknmG27wOS.jpg"
     },
     {
-      "id": 1153576,
-      "title": "Street Fighter",
-      "release_date": "2026-10-13",
-      "vote_average": 6.418,
+      "id": 1300968,
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "release_date": "2026-11-18",
+      "vote_average": 7.6,
       "genre_ids": [
-        28,
-        14
-      ],
-      "overview": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
-      "poster_path": "/rmTVgrYx06UuXirxQgDYYvJ8pwq.jpg"
-    },
-    {
-      "id": 1368337,
-      "title": "La Odisea",
-      "release_date": "2026-07-15",
-      "vote_average": 8.032,
-      "genre_ids": [
-        12,
-        28,
-        14
-      ],
-      "overview": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite.",
-      "poster_path": "/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg"
-    },
-    {
-      "id": 1263337,
-      "title": "El corazón de la bestia",
-      "release_date": "2026-09-23",
-      "vote_average": 7.935,
-      "genre_ids": [
-        12,
-        53
-      ],
-      "overview": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos.",
-      "poster_path": "/kVDHPDggier9ciMc8Xglinq1jWv.jpg"
-    },
-    {
-      "id": 1741617,
-      "title": "Hansel & Gretel's Halloween",
-      "release_date": "2026-08-01",
-      "vote_average": 6.7,
-      "genre_ids": [
-        27,
-        14
-      ],
-      "overview": "",
-      "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg"
-    },
-    {
-      "id": 1255833,
-      "title": "La caída de la ballena",
-      "release_date": "2026-10-14",
-      "vote_average": 7.049,
-      "genre_ids": [
-        53
-      ],
-      "overview": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, hasta que es tragado por una enorme ballena.",
-      "poster_path": "/5d8BZCZQaO3gCdP9JaA5B5qGFsH.jpg"
-    },
-    {
-      "id": 1765072,
-      "title": "Puedes verlo todo",
-      "release_date": "2026-10-16",
-      "vote_average": 8.427,
-      "genre_ids": [
-        99
-      ],
-      "overview": "Treinta y cuatro días antes de ser enviada a prisión, la infame Elizabeth Holmes, fundadora de Silicon Valley, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia el abismo.",
-      "poster_path": "/rIrr6Elak31uAw1UlxVC5iiY9jn.jpg"
-    },
-    {
-      "id": 1423191,
-      "title": "Resident Evil: Noche cero",
-      "release_date": "2026-09-16",
-      "vote_average": 7.525,
-      "genre_ids": [
-        27,
         878,
+        28,
         12
       ],
-      "overview": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
-      "poster_path": "/x0Sh6CnmHwWftPMQNalIFmb2io0.jpg"
-    },
-    {
-      "id": 1726,
-      "title": "Iron man - El hombre de hierro",
-      "release_date": "2008-04-30",
-      "vote_average": 7.668,
-      "genre_ids": [
-        28,
-        878,
-        12
-      ],
-      "overview": "El multimillonario fabricante de armas Tony Stark (Robert Downey Jr.) debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en “El hombre de hierro”, un héroe que se dedica a combatir el mal en todo el mundo",
-      "poster_path": "/bFj7XRg5avQDvuvWaag3IttjEAw.jpg"
+      "overview": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya cobertura transformará para siempre la forma en que Panem vive los Juegos.",
+      "poster_path": "/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg"
     },
     {
       "id": 1400940,
       "title": "Clayface",
       "release_date": "2026-10-19",
-      "vote_average": 7.442,
+      "vote_average": 7.6,
       "genre_ids": [
         27,
         53,
@@ -152,124 +66,100 @@
       "poster_path": "/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg"
     },
     {
-      "id": 1458300,
-      "title": "The Mosquito Bowl: Un partido en plena guerra",
-      "release_date": "2026-10-29",
-      "vote_average": 7.465,
+      "id": 1137888,
+      "title": "Misión bolsa mágica",
+      "release_date": "2026-12-02",
+      "vote_average": 6.514,
       "genre_ids": [
-        10752,
-        18
-      ],
-      "overview": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
-      "poster_path": "/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg"
-    },
-    {
-      "id": 1280115,
-      "title": "El camino del pequeño guerrero",
-      "release_date": "2026-11-24",
-      "vote_average": 7.977,
-      "genre_ids": [
-        18
-      ],
-      "overview": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
-      "poster_path": "/90ZboGgICWBdAojHVXyVuMypeko.jpg"
-    },
-    {
-      "id": 1400837,
-      "title": "Madre siniestra",
-      "release_date": "2026-10-07",
-      "vote_average": 6.581,
-      "genre_ids": [
-        27
-      ],
-      "overview": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia.",
-      "poster_path": "/vnQtwToGRWTuHdLltq3hNdbXkii.jpg"
-    },
-    {
-      "id": 1538497,
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "release_date": "2026-11-25",
-      "vote_average": 6.506,
-      "genre_ids": [
-        16,
-        12,
-        14,
-        10751,
-        35
-      ],
-      "overview": "Billie, una adolescente impulsiva y poco convencional, descubre que posee poderes mágicos secretos; al liberarlos, se ve arrastrada a un viaje espectacular que la lleva más allá de los suburbios y la adentra en Hexe, un vasto reino de brujas. Obligada a unir fuerzas con su cautelosa madre, Alice, ambas desvelan secretos familiares que podrían cambiar para siempre el mundo de las brujas.",
-      "poster_path": "/tTt3P9jEL3VmQ6DKhq04AhlADYz.jpg"
-    },
-    {
-      "id": 1595124,
-      "title": "Hermanastras",
-      "release_date": "2026-11-20",
-      "vote_average": 7.2,
-      "genre_ids": [
-        16,
         10751,
         35,
-        12,
+        28,
         14
       ],
-      "overview": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
-      "poster_path": "/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg"
+      "overview": "Cuando una duende rebelde que le guarda rencor a Santa se roba la icónica bolsa roja, la Navidad de pronto está en peligro. La noche más importante del año está cada vez más próxima, así que Santa recluta a un ladrón (Ritchson) de su lista de niños malos. Pronto, este forma un equipo de hábiles mentes criminales, y un par de duendes y renos, para lograr el atraco más inesperado de sus vidas.",
+      "poster_path": "/8Hg3gYW2By2LoLtnSLCHPPWtdf2.jpg"
     },
     {
-      "id": 1058424,
-      "title": "Hope: El primer impacto",
-      "release_date": "2026-07-15",
-      "vote_average": 6.912,
+      "id": 1481600,
+      "title": "Sárkányok Kabul felett",
+      "release_date": "2025-11-20",
+      "vote_average": 6.2,
       "genre_ids": [
-        878,
-        9648,
-        28
-      ],
-      "overview": "Tras un extraño hallazgo cerca de una aislada ciudad portuaria, los habitantes se ven envueltos en una desesperada lucha por la supervivencia.",
-      "poster_path": "/hHPIefotew38oJm3YCJPAzpi26c.jpg"
-    },
-    {
-      "id": 1480665,
-      "title": "Quasimodo, el alma de París",
-      "release_date": "2026-11-27",
-      "vote_average": 6.528,
-      "genre_ids": [
-        18
-      ],
-      "overview": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
-      "poster_path": "/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg"
-    },
-    {
-      "id": 801688,
-      "title": "కల్కి 2898-ఎ.డి",
-      "release_date": "2024-06-26",
-      "vote_average": 6.4,
-      "genre_ids": [
-        18,
         28,
-        14,
-        878
+        36,
+        18,
+        10752
       ],
       "overview": "",
-      "poster_path": "/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg"
+      "poster_path": "/rHOTaT34vaxzN7TAzgSWHiqCA5p.jpg"
     },
     {
-      "id": 755898,
-      "title": "La guerra de los mundos",
-      "release_date": "2025-07-29",
-      "vote_average": 4.046,
+      "id": 1402181,
+      "title": "சீன்",
+      "release_date": "2026-11-05",
+      "vote_average": 7.7,
       "genre_ids": [
-        878,
+        35,
+        10749,
+        80,
+        28
+      ],
+      "overview": "",
+      "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
+    },
+    {
+      "id": 1368337,
+      "title": "La Odisea",
+      "release_date": "2026-07-15",
+      "vote_average": 8.04,
+      "genre_ids": [
+        12,
+        28,
+        14
+      ],
+      "overview": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite.",
+      "poster_path": "/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg"
+    },
+    {
+      "id": 1255833,
+      "title": "La caída de la ballena",
+      "release_date": "2026-10-14",
+      "vote_average": 7.176,
+      "genre_ids": [
         53
       ],
-      "overview": "Will Radford, un destacado analista de ciberseguridad, pasa sus días rastreando posibles amenazas a la seguridad nacional a través de un programa de vigilancia masiva. Un ataque de una entidad desconocida le lleva a cuestionarse si el gobierno le está ocultando algo a él... y al resto del mundo.",
-      "poster_path": "/fjgSlNGECNgVeMJaOdDAXmGh7ZM.jpg"
+      "overview": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, hasta que es tragado por una enorme ballena.",
+      "poster_path": "/5d8BZCZQaO3gCdP9JaA5B5qGFsH.jpg"
+    },
+    {
+      "id": 1153576,
+      "title": "Street Fighter",
+      "release_date": "2026-10-13",
+      "vote_average": 6.463,
+      "genre_ids": [
+        28,
+        14
+      ],
+      "overview": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
+      "poster_path": "/rmTVgrYx06UuXirxQgDYYvJ8pwq.jpg"
+    },
+    {
+      "id": 1741617,
+      "title": "Hansel & Gretel's Halloween",
+      "release_date": "2026-08-01",
+      "vote_average": 6.591,
+      "genre_ids": [
+        27,
+        14
+      ],
+      "overview": "",
+      "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg"
     },
     {
       "id": 771,
       "title": "Mi pobre angelito",
       "release_date": "1990-11-16",
-      "vote_average": 7.5,
+      "vote_average": 7.477,
       "genre_ids": [
         35,
         10751
@@ -287,25 +177,164 @@
         12
       ],
       "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "poster_path": "/5myJqI5SeZckhC8B2vMz7Nbl46z.jpg"
+      "poster_path": "/qvbjgZjq4DPNHX2LGaXO6wGrchm.jpg"
     },
     {
-      "id": 1496696,
-      "title": "El criadero",
-      "release_date": "2026-10-28",
-      "vote_average": 7.035,
+      "id": 1765072,
+      "title": "Puedes verlo todo",
+      "release_date": "2026-10-16",
+      "vote_average": 8.313,
+      "genre_ids": [
+        99
+      ],
+      "overview": "Treinta y cuatro días antes de ser enviada a prisión, la infame Elizabeth Holmes, fundadora de Silicon Valley, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia el abismo.",
+      "poster_path": "/rIrr6Elak31uAw1UlxVC5iiY9jn.jpg"
+    },
+    {
+      "id": 1379537,
+      "title": "La galerista",
+      "release_date": "2026-12-04",
+      "vote_average": 6.148,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "overview": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
+      "poster_path": "/lcN6FRm3AXaUEj4FDiZ9z1HTd7p.jpg"
+    },
+    {
+      "id": 755898,
+      "title": "La guerra de los mundos",
+      "release_date": "2025-07-29",
+      "vote_average": 4.042,
+      "genre_ids": [
+        878,
+        53
+      ],
+      "overview": "Will Radford, un destacado analista de ciberseguridad, pasa sus días rastreando posibles amenazas a la seguridad nacional a través de un programa de vigilancia masiva. Un ataque de una entidad desconocida le lleva a cuestionarse si el gobierno le está ocultando algo a él... y al resto del mundo.",
+      "poster_path": "/fjgSlNGECNgVeMJaOdDAXmGh7ZM.jpg"
+    },
+    {
+      "id": 1263337,
+      "title": "El corazón de la bestia",
+      "release_date": "2026-09-23",
+      "vote_average": 7.914,
+      "genre_ids": [
+        12,
+        53
+      ],
+      "overview": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos.",
+      "poster_path": "/kVDHPDggier9ciMc8Xglinq1jWv.jpg"
+    },
+    {
+      "id": 1058424,
+      "title": "Hope: El primer impacto",
+      "release_date": "2026-07-15",
+      "vote_average": 6.964,
+      "genre_ids": [
+        878,
+        9648,
+        28
+      ],
+      "overview": "Tras un extraño hallazgo cerca de una aislada ciudad portuaria, los habitantes se ven envueltos en una desesperada lucha por la supervivencia.",
+      "poster_path": "/hHPIefotew38oJm3YCJPAzpi26c.jpg"
+    },
+    {
+      "id": 1423191,
+      "title": "Resident Evil: Noche cero",
+      "release_date": "2026-09-16",
+      "vote_average": 7.523,
+      "genre_ids": [
+        27,
+        878,
+        12
+      ],
+      "overview": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
+      "poster_path": "/x0Sh6CnmHwWftPMQNalIFmb2io0.jpg"
+    },
+    {
+      "id": 693134,
+      "title": "Duna: Parte dos",
+      "release_date": "2024-02-27",
+      "vote_average": 8.145,
+      "genre_ids": [
+        878,
+        12
+      ],
+      "overview": "Sigue la mítica jornada de Paul Atreides mientras se une con Chani y los Fremen en su camino hacia la venganza contra los conspiradores que destruyeron a su familia. Enfrentado a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por prevenir un terrible futuro que solo él puede prever.",
+      "poster_path": "/2fEI30mXAYUcimE9aU6R6xL5n2y.jpg"
+    },
+    {
+      "id": 1538497,
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "release_date": "2026-11-25",
+      "vote_average": 6.485,
+      "genre_ids": [
+        16,
+        12,
+        14,
+        10751,
+        35
+      ],
+      "overview": "Billie, una adolescente impulsiva y poco convencional, descubre que posee poderes mágicos secretos; al liberarlos, se ve arrastrada a un viaje espectacular que la lleva más allá de los suburbios y la adentra en Hexe, un vasto reino de brujas. Obligada a unir fuerzas con su cautelosa madre, Alice, ambas desvelan secretos familiares que podrían cambiar para siempre el mundo de las brujas.",
+      "poster_path": "/tTt3P9jEL3VmQ6DKhq04AhlADYz.jpg"
+    },
+    {
+      "id": 1595124,
+      "title": "Hermanastras",
+      "release_date": "2026-11-20",
+      "vote_average": 7.229,
+      "genre_ids": [
+        16,
+        10751,
+        35,
+        12,
+        14
+      ],
+      "overview": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
+      "poster_path": "/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg"
+    },
+    {
+      "id": 687163,
+      "title": "Proyecto Fin del Mundo",
+      "release_date": "2026-03-15",
+      "vote_average": 8.607,
+      "genre_ids": [
+        878,
+        12
+      ],
+      "overview": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
+      "poster_path": "/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg"
+    },
+    {
+      "id": 438631,
+      "title": "Duna",
+      "release_date": "2021-09-15",
+      "vote_average": 7.788,
+      "genre_ids": [
+        878,
+        12
+      ],
+      "overview": "Paul Atreides, un joven brillante y talentoso nacido en un gran destino más allá de su entendimiento, debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su pueblo.",
+      "poster_path": "/2Y2lnxVROoifxurmM6Tnp320VRs.jpg"
+    },
+    {
+      "id": 1339713,
+      "title": "Obsesión",
+      "release_date": "2026-05-13",
+      "vote_average": 8.146,
       "genre_ids": [
         27,
         53
       ],
-      "overview": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
-      "poster_path": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg"
+      "overview": "Tras romper el misterioso \"Sauce de un Deseo\" para conquistar el corazón de la chica que le gusta, un romántico empedernido consigue exactamente lo que pedía, pero pronto descubre que algunos deseos tienen un precio oscuro y siniestro.",
+      "poster_path": "/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg"
     },
     {
       "id": 1562642,
       "title": "El Ángel Guardián",
       "release_date": "2026-11-04",
-      "vote_average": 8.511,
+      "vote_average": 8.5,
       "genre_ids": [
         28,
         53
@@ -314,10 +343,158 @@
       "poster_path": "/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg"
     },
     {
+      "id": 157336,
+      "title": "Interestelar",
+      "release_date": "2014-11-04",
+      "vote_average": 8.494,
+      "genre_ids": [
+        12,
+        18,
+        878
+      ],
+      "overview": "Cooper y un grupo de exploradores utilizan un agujero de gusano recién descubierto para superar las limitaciones de los viajes espaciales humanos y conquistar las vastas distancias que implica un viaje interestelar.",
+      "poster_path": "/oBvINgU5r10WHvG6VSopCOlWtJP.jpg"
+    },
+    {
+      "id": 1280115,
+      "title": "El camino del pequeño guerrero",
+      "release_date": "2026-11-24",
+      "vote_average": 7.8,
+      "genre_ids": [
+        18
+      ],
+      "overview": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
+      "poster_path": "/90ZboGgICWBdAojHVXyVuMypeko.jpg"
+    },
+    {
+      "id": 1588626,
+      "title": "Atrapada en las vacaciones",
+      "release_date": "2026-12-02",
+      "vote_average": 6.435,
+      "genre_ids": [
+        10749,
+        35,
+        14
+      ],
+      "overview": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "poster_path": "/ltI4a1W7QILJfadVyY46lYVMfEX.jpg"
+    },
+    {
+      "id": 1078446,
+      "title": "Noche sin paz 2",
+      "release_date": "2026-12-02",
+      "vote_average": 6.73,
+      "genre_ids": [
+        28,
+        35
+      ],
+      "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "poster_path": "/nSyUjEmIcsuL82Ki0uBSBVM7e1V.jpg"
+    },
+    {
+      "id": 26817,
+      "title": "El sexo y la joven soltera",
+      "release_date": "1964-12-25",
+      "vote_average": 6.6,
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "overview": "Bob Weston es el canallesco editor de una publicación que se vanagloria de difamar a los protagonistas de sus artículos. Su próxima víctima será la psicóloga Helen Brown, autora de una guía para que las mujeres solteras encuentren al hombre de sus sueños. Bob quiere entrevistarla, pero Helen se niega a recibirlo, así que tendrá que ingeniárselas para llegar hasta ella.",
+      "poster_path": "/vR4mOSbcTUDvtakrwg2OxAGv3NG.jpg"
+    },
+    {
+      "id": 278,
+      "title": "Sueño de fuga",
+      "release_date": "1994-09-23",
+      "vote_average": 8.736,
+      "genre_ids": [
+        18,
+        80
+      ],
+      "overview": "Andy Dufresne es un banquero injustamente encarcelado en la prisión de Shawshank por el asesinato de su esposa y su amante. Dentro de prisión, Andy entabla una amistad con Red, un prisionero con habilidades para conseguir cosas. Estos dos hombres encarcelados se unirán durante años, encontrando consuelo y eventual redención a través de actos de decencia común.",
+      "poster_path": "/l6V3TEoJlGh3ztAFxK2hemHfDJ2.jpg"
+    },
+    {
+      "id": 1400837,
+      "title": "Madre siniestra",
+      "release_date": "2026-10-07",
+      "vote_average": 6.599,
+      "genre_ids": [
+        27
+      ],
+      "overview": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia.",
+      "poster_path": "/vnQtwToGRWTuHdLltq3hNdbXkii.jpg"
+    },
+    {
+      "id": 155,
+      "title": "Batman: El caballero de la noche",
+      "release_date": "2008-07-16",
+      "vote_average": 8.541,
+      "genre_ids": [
+        28,
+        53,
+        80
+      ],
+      "overview": "Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.",
+      "poster_path": "/vLFCrzI3V4kbze877tP1H7TqppL.jpg"
+    },
+    {
+      "id": 27205,
+      "title": "El Origen",
+      "release_date": "2010-07-15",
+      "vote_average": 8.373,
+      "genre_ids": [
+        28,
+        878,
+        80
+      ],
+      "overview": "Dom Cobb es un ladrón de secretos que se sumerge en los sueños de otros para extraer información. Para redimirse, debe implantar una idea en lugar de extraerla. En un viaje de sueños dentro de sueños, lucha por la redención mientras se enfrenta a sus propios demonios.",
+      "poster_path": "/xgPGDEKkBrXhPaNmwIlf8e2RCMk.jpg"
+    },
+    {
+      "id": 656908,
+      "title": "Ramayana: El Nacimiento de una Leyenda",
+      "release_date": "2026-11-05",
+      "vote_average": 7.4,
+      "genre_ids": [
+        28,
+        12,
+        18
+      ],
+      "overview": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
+      "poster_path": "/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg"
+    },
+    {
+      "id": 1400336,
+      "title": "La nueva Focker",
+      "release_date": "2026-11-21",
+      "vote_average": 6.955,
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "overview": "Henry, el hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "poster_path": "/kiagXCuuvdE28GspcvOXlfFI0J3.jpg"
+    },
+    {
+      "id": 1726,
+      "title": "Iron man - El hombre de hierro",
+      "release_date": "2008-04-30",
+      "vote_average": 7.669,
+      "genre_ids": [
+        28,
+        878,
+        12
+      ],
+      "overview": "El multimillonario fabricante de armas Tony Stark (Robert Downey Jr.) debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en “El hombre de hierro”, un héroe que se dedica a combatir el mal en todo el mundo",
+      "poster_path": "/bFj7XRg5avQDvuvWaag3IttjEAw.jpg"
+    },
+    {
       "id": 1551025,
       "title": "Cómo proteger a una estrella",
       "release_date": "2026-11-18",
-      "vote_average": 6.781,
+      "vote_average": 6.692,
       "genre_ids": [
         10749,
         35
@@ -326,23 +503,200 @@
       "poster_path": "/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg"
     },
     {
-      "id": 1195803,
-      "title": "El hombre de mis fantasias",
-      "release_date": "2026-10-21",
-      "vote_average": 7.6,
+      "id": 1567605,
+      "title": "Ebenezer: Los fantasmas de Navidad",
+      "release_date": "2026-11-11",
+      "vote_average": 7.46,
       "genre_ids": [
-        10749,
         14,
         35
       ],
-      "overview": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
-      "poster_path": "/rdukIaIVFRrjy51jIdd5PTKwhKv.jpg"
+      "overview": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención.",
+      "poster_path": "/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg"
+    },
+    {
+      "id": 238,
+      "title": "El Padrino",
+      "release_date": "1972-03-14",
+      "vote_average": 8.7,
+      "genre_ids": [
+        18,
+        80
+      ],
+      "overview": "Don Vito Corleone es el respetado y temido jefe de una de las cinco familias de la mafia de Nueva York. Tiene cuatro hijos: una chica, Connie, y tres varones: el impulsivo Sonny, el pusilánime Freddie y Michael, que no quiere saber nada de los negocios de su padre. Cuando Corleone, siempre aconsejado por su consejero Tom Hagen, se niega a intervenir en el negocio de las drogas, el jefe de otra banda ordena su asesinato. Empieza entonces una violenta y cruenta guerra entre las familias mafiosas.",
+      "poster_path": "/ApiEfzSkrqS4m1L5a2GwWXzIiAs.jpg"
+    },
+    {
+      "id": 1458300,
+      "title": "The Mosquito Bowl: Un partido en plena guerra",
+      "release_date": "2026-10-29",
+      "vote_average": 7.441,
+      "genre_ids": [
+        10752,
+        18
+      ],
+      "overview": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+      "poster_path": "/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg"
+    },
+    {
+      "id": 24428,
+      "title": "Avengers: Los Vengadores",
+      "release_date": "2012-04-25",
+      "vote_average": 8.087,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "overview": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro. Adaptación del cómic de Marvel \"Los Vengadores\", el legendario grupo de superhéroes formado por Ironman, Hulk, Thor y el Capitán América entre otros.",
+      "poster_path": "/cWNIua1iPA4kGyQxJGvnx7UIzoT.jpg"
+    },
+    {
+      "id": 299536,
+      "title": "Avengers: Infinity War",
+      "release_date": "2018-04-25",
+      "vote_average": 8.246,
+      "genre_ids": [
+        12,
+        28,
+        878
+      ],
+      "overview": "Los Vengadores y sus aliados deben estar dispuestos a sacrificarlo todo para intentar derrotar al poderoso Thanos antes de que su ataque de devastación y ruina ponga fin al universo.",
+      "poster_path": "/G7GOAKUjxIjMUVKBhXOviohEB0.jpg"
+    },
+    {
+      "id": 872585,
+      "title": "Oppenheimer",
+      "release_date": "2023-07-19",
+      "vote_average": 8.022,
+      "genre_ids": [
+        18,
+        36,
+        10752
+      ],
+      "overview": "Película sobre el físico J. Robert Oppenheimer y su papel como desarrollador de la bomba atómica. Basada en el libro 'American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer' de Kai Bird y Martin J. Sherwin.",
+      "poster_path": "/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg"
+    },
+    {
+      "id": 671,
+      "title": "Harry Potter y la piedra filosofal",
+      "release_date": "2001-11-16",
+      "vote_average": 7.904,
+      "genre_ids": [
+        12,
+        14
+      ],
+      "overview": "Al cumplir los once años, Harry Potter descubre que es un mago y que es hijo de dos destacados hechiceros. Mientras estudia en la escuela Hogwarts de Magia y Hechicería, poco a poco descubre más la verdad sobre la muerte de sus padres hechiceros.",
+      "poster_path": "/hThgW1MdAS0KZIlJUwBv6csjaMI.jpg"
+    },
+    {
+      "id": 299534,
+      "title": "Avengers: Endgame",
+      "release_date": "2019-04-24",
+      "vote_average": 8.247,
+      "genre_ids": [
+        12,
+        878,
+        28
+      ],
+      "overview": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo.",
+      "poster_path": "/uIPTS25whXkAAfRqptuPX4y4XiS.jpg"
+    },
+    {
+      "id": 129,
+      "title": "El viaje de Chihiro",
+      "release_date": "2001-07-20",
+      "vote_average": 8.537,
+      "genre_ids": [
+        16,
+        10751,
+        14,
+        12
+      ],
+      "overview": "Durante la mudanza de su familia a los suburbios, una huraña niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
+      "poster_path": "/4TfZdXABpM0j0FIyRSUQDUXxVwV.jpg"
+    },
+    {
+      "id": 634649,
+      "title": "Spider-Man: Sin camino a casa",
+      "release_date": "2021-12-15",
+      "vote_average": 7.943,
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "overview": "Peter Parker es desenmascarado y ya no puede separar su vida normal de los altos riesgos de ser un súper héroe. Cuando pide ayuda al Doctor Strange para recuperar su secreto, el hechizo crea un agujero en su mundo, liberando a los villanos más poderosos que han luchado con cualquier Spider-Man, en cualquier universo. Ahora Peter debe de superar su reto más grande, que no solo alterara su propio futuro pero el del multiverso, forzándolo a descubrir lo que realmente significa ser Spider-Man.",
+      "poster_path": "/9OGkKMnYgSc0TzSIErcOOiKllrK.jpg"
+    },
+    {
+      "id": 1480665,
+      "title": "Quasimodo, el alma de París",
+      "release_date": "2026-11-27",
+      "vote_average": 6.607,
+      "genre_ids": [
+        18
+      ],
+      "overview": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
+      "poster_path": "/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg"
+    },
+    {
+      "id": 940009,
+      "title": "Ray Gunn",
+      "release_date": "2026-12-02",
+      "vote_average": 9.2,
+      "genre_ids": [
+        16,
+        878,
+        80,
+        9648
+      ],
+      "overview": "En Metropia, una gigantesca ciudad en un futuro alternativo visto desde 1939, el detective privado Raymond Gunn y su compañero alienígena Eyera aceptan un trabajo de espionaje relacionado con la estrella del pop Venus Nova. Sin embargo, Gunn termina envuelto en un misterio de asesinato como ningún otro caso que haya investigado.",
+      "poster_path": "/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg"
+    },
+    {
+      "id": 120,
+      "title": "El señor de los anillos: La comunidad del anillo",
+      "release_date": "2001-12-18",
+      "vote_average": 8.453,
+      "genre_ids": [
+        12,
+        14,
+        28
+      ],
+      "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
+      "poster_path": "/c0JBwQgLm5bmXOg8oy7A65g9yf2.jpg"
+    },
+    {
+      "id": 603,
+      "title": "Matrix",
+      "release_date": "1999-03-31",
+      "vote_average": 8.266,
+      "genre_ids": [
+        28,
+        878
+      ],
+      "overview": "Un hacker informático aprende de misteriosos rebeldes la verdadera naturaleza de su realidad y su papel en la guerra contra sus controladores.",
+      "poster_path": "/iTeyYMmNqukMzJJyEz0LkD85dQU.jpg"
+    },
+    {
+      "id": 1381071,
+      "title": "Godzilla Minus Zero",
+      "release_date": "2026-11-03",
+      "vote_average": 7.6,
+      "genre_ids": [
+        878,
+        27,
+        28
+      ],
+      "overview": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
+      "poster_path": "/PqwtogA5wRRkboXSQQNuxtXwoy.jpg"
     },
     {
       "id": 101299,
       "title": "Los juegos del hambre: En llamas",
       "release_date": "2013-11-15",
-      "vote_average": 7.4,
+      "vote_average": 7.429,
       "genre_ids": [
         12,
         28,
@@ -363,123 +717,10 @@
       "poster_path": "/mpdCEMQwFn9Oq5sjix5EMc4mZQf.jpg"
     },
     {
-      "id": 1339713,
-      "title": "Obsesión",
-      "release_date": "2026-05-13",
-      "vote_average": 8.154,
-      "genre_ids": [
-        27,
-        53
-      ],
-      "overview": "Tras romper el misterioso \"Sauce de un Deseo\" para conquistar el corazón de la chica que le gusta, un romántico empedernido consigue exactamente lo que pedía, pero pronto descubre que algunos deseos tienen un precio oscuro y siniestro.",
-      "poster_path": "/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg"
-    },
-    {
-      "id": 26817,
-      "title": "El sexo y la joven soltera",
-      "release_date": "1964-12-25",
-      "vote_average": 6.6,
-      "genre_ids": [
-        35,
-        10749
-      ],
-      "overview": "Bob Weston es el canallesco editor de una publicación que se vanagloria de difamar a los protagonistas de sus artículos. Su próxima víctima será la psicóloga Helen Brown, autora de una guía para que las mujeres solteras encuentren al hombre de sus sueños. Bob quiere entrevistarla, pero Helen se niega a recibirlo, así que tendrá que ingeniárselas para llegar hasta ella.",
-      "poster_path": "/vR4mOSbcTUDvtakrwg2OxAGv3NG.jpg"
-    },
-    {
-      "id": 656908,
-      "title": "Ramayana: El Nacimiento de una Leyenda",
-      "release_date": "2026-11-05",
-      "vote_average": 7.438,
-      "genre_ids": [
-        28,
-        12,
-        18
-      ],
-      "overview": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
-      "poster_path": "/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg"
-    },
-    {
-      "id": 1406492,
-      "title": "La venganza del Charro Negro",
-      "release_date": "2026-10-22",
-      "vote_average": 7,
-      "genre_ids": [
-        16,
-        14,
-        10751,
-        27
-      ],
-      "overview": "Después de varios años, el temible Charro Negro regresa con un nuevo propósito: vengarse de Leo San Juan y cobrar una deuda que ha quedado pendiente. Para lograrlo, liberará a algunas de las criaturas y leyendas sobrenaturales que Leo ha enfrentado a lo largo de sus aventuras, obligándolo a reencontrarse con sus antiguos enemigos. Pero esta vez, el Charro Negro tiene un objetivo mucho más personal: su hermano, Nando. Mientras las leyendas se desatan y el peligro crece, Leo deberá proteger a su hermano y reunir nuevamente a sus amigos para descubrir el verdadero plan del Charro Negro. En una aventura que llevará al grupo al límite, Leo tendrá que enfrentarse una vez más a las criaturas de su pasado y descubrir que, para derrotar al Charro Negro, no solo tendrá que demostrar su valentía, sino luchar por aquello que más quiere.",
-      "poster_path": "/in3F0moyJ5EDpwRmXRFV9UVac1B.jpg"
-    },
-    {
-      "id": 1400336,
-      "title": "La nueva Focker",
-      "release_date": "2026-11-21",
-      "vote_average": 7.237,
-      "genre_ids": [
-        35,
-        10749
-      ],
-      "overview": "Henry, el hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "poster_path": "/kiagXCuuvdE28GspcvOXlfFI0J3.jpg"
-    },
-    {
-      "id": 687163,
-      "title": "Proyecto Fin del Mundo",
-      "release_date": "2026-03-15",
-      "vote_average": 8.6,
-      "genre_ids": [
-        878,
-        12
-      ],
-      "overview": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
-      "poster_path": "/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg"
-    },
-    {
-      "id": 1507696,
-      "title": "Apocalipsis Z: Nuevo mundo",
-      "release_date": "2026-10-09",
-      "vote_average": 6.16,
-      "genre_ids": [
-        28,
-        53,
-        27
-      ],
-      "overview": "Secuela de 'Apocalipsis Z: El principio del fin'. La historia nos traslada a unas Islas Canarias que se han convertido en el último refugio de Europa tras el brote del virus TSJ. Cuando una misión especial parte hacia la península en busca de suministros vitales, Roberto (Carlos Alcaide) se une al equipo con dudosas intenciones. La peligrosa operación se transforma en una carrera desesperada por la supervivencia, y Roberto y sus compañeros se encontrarán entre hordas de infectados y lealtades divididas. Entonces surge la eterna pregunta: ¿salvarse uno mismo o arriesgarlo todo para salvar lo poco que queda de humanidad?",
-      "poster_path": "/pS2R3DEiucuizVkKP80qzdO97TE.jpg"
-    },
-    {
-      "id": 693134,
-      "title": "Duna: Parte dos",
-      "release_date": "2024-02-27",
-      "vote_average": 8.145,
-      "genre_ids": [
-        878,
-        12
-      ],
-      "overview": "Sigue la mítica jornada de Paul Atreides mientras se une con Chani y los Fremen en su camino hacia la venganza contra los conspiradores que destruyeron a su familia. Enfrentado a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por prevenir un terrible futuro que solo él puede prever.",
-      "poster_path": "/6o5cJjA4srfvU52UKWaqPUuPPgl.jpg"
-    },
-    {
-      "id": 157336,
-      "title": "Interestelar",
-      "release_date": "2014-11-04",
-      "vote_average": 8.494,
-      "genre_ids": [
-        12,
-        18,
-        878
-      ],
-      "overview": "Cooper y un grupo de exploradores utilizan un agujero de gusano recién descubierto para superar las limitaciones de los viajes espaciales humanos y conquistar las vastas distancias que implica un viaje interestelar.",
-      "poster_path": "/oBvINgU5r10WHvG6VSopCOlWtJP.jpg"
-    },
-    {
       "id": 131631,
       "title": "Los juegos del hambre: Sinsajo - Parte 1",
       "release_date": "2014-11-19",
-      "vote_average": 6.8,
+      "vote_average": 6.817,
       "genre_ids": [
         878,
         12,
@@ -489,42 +730,519 @@
       "poster_path": "/c03d7m2AvBrzNRhvBeoqVs9AG01.jpg"
     },
     {
-      "id": 1244523,
-      "title": "Terror en el Amazonas",
-      "release_date": "2026-10-01",
-      "vote_average": 5.9,
+      "id": 1195803,
+      "title": "El hombre de mis fantasias",
+      "release_date": "2026-10-21",
+      "vote_average": 7.586,
       "genre_ids": [
+        10749,
+        14,
+        35
+      ],
+      "overview": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
+      "poster_path": "/rdukIaIVFRrjy51jIdd5PTKwhKv.jpg"
+    },
+    {
+      "id": 791523,
+      "title": "Wildwood: El bosque salvaje",
+      "release_date": "2026-10-22",
+      "vote_average": 8.4,
+      "genre_ids": [
+        16,
         12,
+        14
+      ],
+      "overview": "Después de que su hermano bebé es secuestrado por una parvada de cuervos, la decidida adolescente Prue McKeel y su compañero Curtis Mehlberg inician una desesperada misión de rescate hacia el Bosque Impasable, un bosque encantado oculto justo más allá de Portland, Oregón.",
+      "poster_path": "/3AxfnEViGaVspgifEag5au5bVJc.jpg"
+    },
+    {
+      "id": 772,
+      "title": "Mi pobre angelito 2: Perdido en Nueva York",
+      "release_date": "1992-11-15",
+      "vote_average": 6.8,
+      "genre_ids": [
+        35,
+        10751,
+        12
+      ],
+      "overview": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+      "poster_path": "/48Wa6L2QzY47nWqtRCgiqYlecc9.jpg"
+    },
+    {
+      "id": 1496696,
+      "title": "El criadero",
+      "release_date": "2026-10-28",
+      "vote_average": 7.072,
+      "genre_ids": [
         27,
         53
       ],
-      "overview": "Un grupo de médicos se interna en la selva amazónica para realizar una misión humanitaria, pero su llegada altera el equilibrio de un territorio donde la naturaleza aún guarda secretos imposibles de controlar. Pronto descubrirán que no están solos: una criatura ancestral, conocida como la Boiúna, emerge para reclamar su dominio. Atrapados entre la selva, el río y un depredador que domina ambos mundos, deberán luchar por sobrevivir en un lugar donde la línea entre cazador y presa desaparece.",
-      "poster_path": "/akm6jAZWebBOKweMp6G9TgkefrZ.jpg"
+      "overview": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
+      "poster_path": "/oq7U5ll7FG16WbVecLckJeE3FNG.jpg"
     },
     {
-      "id": 155,
-      "title": "Batman: El caballero de la noche",
-      "release_date": "2008-07-16",
-      "vote_average": 8.541,
+      "id": 1084244,
+      "title": "Toy Story 5",
+      "release_date": "2026-06-17",
+      "vote_average": 8.222,
+      "genre_ids": [
+        16,
+        10751,
+        35,
+        12
+      ],
+      "overview": "Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.",
+      "poster_path": "/zkQmhKTszD48vEcjIfwAlqLnGSr.jpg"
+    },
+    {
+      "id": 1422041,
+      "title": "La bola negra",
+      "release_date": "2026-09-25",
+      "vote_average": 7.795,
+      "genre_ids": [
+        18,
+        10752
+      ],
+      "overview": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+      "poster_path": "/t1azKLExwUxKj6v6m2L535evuRa.jpg"
+    },
+    {
+      "id": 122,
+      "title": "El señor de los anillos: El retorno del rey",
+      "release_date": "2003-12-17",
+      "vote_average": 8.509,
+      "genre_ids": [
+        12,
+        14,
+        28
+      ],
+      "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+      "poster_path": "/gxdyleMfqmwyLVB2dy7JVl93DC9.jpg"
+    },
+    {
+      "id": 1457866,
+      "title": "Las nuevas desventuras de Cliff Booth",
+      "release_date": "2026-11-25",
+      "vote_average": 7.823,
+      "genre_ids": [
+        53,
+        80,
+        35
+      ],
+      "overview": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia.",
+      "poster_path": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg"
+    },
+    {
+      "id": 695721,
+      "title": "Los juegos del hambre: La balada de pájaros cantores y serpientes",
+      "release_date": "2023-11-15",
+      "vote_average": 6.943,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "overview": "Años antes de convertirse en el tiránico Presidente de Panem, el Coriolanus Snow de 18 años es la última esperanza de su desvaneciente linaje, la una vez orgullosa familia que había caído en desgracia en un Capitolio post-guerra. Con los décimos Juegos del Hambre aproximándose rápidamente, el joven Snow se sorprende cuando es asignado como mentor de Lucy Gray Baird, la niña tributo del empobrecido Distrito 12. Pero luego de que Lucy Gray consigue toda la atención de Panem al cantar desafiante durante la ceremonia de la cosecha, Snow piensa que podría dar vuelta su suerte. Uniendo sus instintos de espectáculo y de encontrada astucia política, la carrera de Snow y Lucy Gray para sobrevivir revelerá quién es un pájaro cantor, y quién es una víbora.",
+      "poster_path": "/z9oNYBLNa6f4MyLIkihlDSi1hxe.jpg"
+    },
+    {
+      "id": 1570488,
+      "title": "La razón de estar contigo: Una Navidad perfecta",
+      "release_date": "2026-11-04",
+      "vote_average": 6.95,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "overview": "Cuando una emergencia médica sacude a la familia Goss, su sabio perro Winstead decide hacer todo lo posible para mantener a sus humanos unidos antes de la Nochebuena.",
+      "poster_path": "/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg"
+    },
+    {
+      "id": 1384216,
+      "title": "La guerra de los últimos",
+      "release_date": "2026-08-26",
+      "vote_average": 7.171,
       "genre_ids": [
         28,
         53,
-        80
+        878
       ],
-      "overview": "Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.",
-      "poster_path": "/vLFCrzI3V4kbze877tP1H7TqppL.jpg"
+      "overview": "Tras la devastación mundial causada por una pandemia, un hombre vive una existencia solitaria en un hangar de aviones en Colorado con su perro y un hosco pistolero con quien ha entablado amistad. Cuando escucha una misteriosa transmisión por radio mientras vuela su viejo Cessna, comienza una búsqueda para descubrir el origen del sonido.",
+      "poster_path": "/flipeYd0sa4y4kpIc7Pn59JeBIj.jpg"
     },
     {
-      "id": 438631,
-      "title": "Duna",
-      "release_date": "2021-09-15",
-      "vote_average": 7.8,
+      "id": 550,
+      "title": "El club de la pelea",
+      "release_date": "1999-10-15",
+      "vote_average": 8.438,
       "genre_ids": [
+        18,
+        53
+      ],
+      "overview": "Un hombre consumido por el insomnio y una vida sin sentido conoce a Tyler Durden, un carismático anarquista que lo arrastra a un club secreto donde el dolor despierta algo dormido. Lo que comienza como liberación pronto se convierte en una guerra contra el sistema…",
+      "poster_path": "/bI0BhpswEApC0B17RhLZtRVPZiQ.jpg"
+    },
+    {
+      "id": 414906,
+      "title": "Batman",
+      "release_date": "2022-03-01",
+      "vote_average": 7.674,
+      "genre_ids": [
+        80,
+        9648,
+        53
+      ],
+      "overview": "Cuando un asesino se dirige a la élite de Gotham con una serie de maquinaciones sádicas, un rastro de pistas crípticas envía Batman a una investigación en los bajos fondos. A medida que las pruebas comienzan a acercarse a su casa y se hace evidente la magnitud de los planes del autor, Batman debe forjar nuevas relaciones, desenmascarar al culpable y hacer justicia al abuso de poder y la corrupción que durante mucho tiempo han asolado Gotham City.",
+      "poster_path": "/kOD0qxiUmSg7M5LeHNWT6KffsNQ.jpg"
+    },
+    {
+      "id": 1101383,
+      "title": "El final de la Calle Oak",
+      "release_date": "2026-08-12",
+      "vote_average": 6.957,
+      "genre_ids": [
+        878,
+        9648,
+        53
+      ],
+      "overview": "Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.",
+      "poster_path": "/gaW5bvDp1B8gQraGFNSJNSemKwo.jpg"
+    },
+    {
+      "id": 497,
+      "title": "Milagros Inesperados",
+      "release_date": "1999-12-10",
+      "vote_average": 8.504,
+      "genre_ids": [
+        14,
+        18,
+        80
+      ],
+      "overview": "Las vidas de los guardias del corredor de la muerte se ven afectadas por uno de sus cargos: un hombre negro acusado de asesinato y violación de niños, pero que tiene un misterioso don.",
+      "poster_path": "/7ezlnHDn6clFku58TmFmpKUQUqf.jpg"
+    },
+    {
+      "id": 617126,
+      "title": "Los 4 Fantásticos: Primeros pasos",
+      "release_date": "2025-07-23",
+      "vote_average": 6.919,
+      "genre_ids": [
+        878,
+        12,
+        28
+      ],
+      "overview": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enigmático heraldo, Silver Surfer.",
+      "poster_path": "/lESwYExnRVCDscOmdvklWxZgWUp.jpg"
+    },
+    {
+      "id": 335984,
+      "title": "Blade Runner 2049",
+      "release_date": "2017-10-04",
+      "vote_average": 7.616,
+      "genre_ids": [
+        878,
+        18
+      ],
+      "overview": "En 2049, K es uno de los esclavos androides de la nueva serie Nexus-9 llamados replicantes. K también es un Blade Runner, un cazador de replicantes rebeldes, que termina realizando un importante descubrimiento durante una de sus misiones. Luego de ser ordenado buscar y destruir cualquier evidencia del suceso, el androide termina tras la pista de Rick Deckard, un misterioso ex Blade Runner desparecido por más de 30 años. Secuela del icónico filme de ciencia ficción de 1982, Blade Runner.",
+      "poster_path": "/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg"
+    },
+    {
+      "id": 1084242,
+      "title": "Zootopia 2",
+      "release_date": "2025-11-26",
+      "vote_average": 7.657,
+      "genre_ids": [
+        12,
+        16,
+        35,
+        9648,
+        10751
+      ],
+      "overview": "Tras resolver el caso más importante de la historia de Zootopia, los policías novatos Judy Hopps y Nick Wilde se encuentran en la sinuosa pista de un gran misterio cuando Gary De'Snake llega y revoluciona la metrópolis animal.",
+      "poster_path": "/LrMBxFwnsMgXTnaWqHYinn3vDN.jpg"
+    },
+    {
+      "id": 597,
+      "title": "Titanic",
+      "release_date": "1997-12-18",
+      "vote_average": 7.9,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "overview": "El romance florece entre Jack Dawson y Rose DeWitt Bukater en el esplendoroso transatlántico RMS Titanic. Su amor, como el barco, desafía las olas del destino. Pero cuando el Titanic choca con el iceberg, su historia se convierte en una épica de sacrificio y supervivencia, en la que el amor perdurará más allá de las profundidades del mar.",
+      "poster_path": "/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg"
+    },
+    {
+      "id": 496243,
+      "title": "Parásitos",
+      "release_date": "2019-05-30",
+      "vote_average": 8.489,
+      "genre_ids": [
+        35,
+        53,
+        18
+      ],
+      "overview": "Tanto Gi Taek como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo, empieza a recibir clases particulares en casa de Park, las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados impresivibles.",
+      "poster_path": "/j4AOjNlhvudYDijiT0lxeHAsPkk.jpg"
+    },
+    {
+      "id": 1204680,
+      "title": "Coyote vs. Acme",
+      "release_date": "2026-08-20",
+      "vote_average": 8.1,
+      "genre_ids": [
+        35,
+        12,
+        10751,
+        16
+      ],
+      "overview": "Luego de que los productos Acme le fallan demasiadas veces en su tenaz búsqueda del Correcaminos, Wile E. Coyote decide contratar a un abogado especializado en vallas publicitarias para demandar a Acme Corporation.",
+      "poster_path": "/e4P8CIoffzsyjTm9e6U87Mng2CU.jpg"
+    },
+    {
+      "id": 1083381,
+      "title": "Backrooms: Sin salida",
+      "release_date": "2026-05-27",
+      "vote_average": 6.978,
+      "genre_ids": [
+        27,
+        9648,
+        878
+      ],
+      "overview": "Una extraña puerta aparece en el sótano de una exposición de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para salvarlo.",
+      "poster_path": "/3YTb97zytlWRWZb7HrOiEhk4e6f.jpg"
+    },
+    {
+      "id": 680,
+      "title": "Tiempos Violentos",
+      "release_date": "1994-09-10",
+      "vote_average": 8.48,
+      "genre_ids": [
+        53,
+        80,
+        35
+      ],
+      "overview": "Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando llega la hora de trabajar, ambos deben ponerse manos a la obra. Su misión: recuperar un misterioso maletín.",
+      "poster_path": "/sjb1KYPp57GhG96Sc6WJDddP3f7.jpg"
+    },
+    {
+      "id": 986056,
+      "title": "Thunderbolts*",
+      "release_date": "2025-04-30",
+      "vote_average": 7.287,
+      "genre_ids": [
+        28,
         878,
         12
       ],
-      "overview": "Paul Atreides, un joven brillante y talentoso nacido en un gran destino más allá de su entendimiento, debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su pueblo.",
-      "poster_path": "/1Op57Khovv3ANSWn3TvhMStBboV.jpg"
+      "overview": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
+      "poster_path": "/yDWU8YyFkPnlVY627QXPvct8bz9.jpg"
+    },
+    {
+      "id": 8871,
+      "title": "El Grinch",
+      "release_date": "2000-11-17",
+      "vote_average": 6.781,
+      "genre_ids": [
+        10751,
+        35,
+        14
+      ],
+      "overview": "Dentro de un copo de nieve existe la tierra mágica de Villa Quien. En Villa Quien, viven los Quienes, que aman la Navidad, pero justo fuera de su querida villa quien vive el Grinch. El Grinch es una criatura desagradable que odia la Navidad, y trama  robarla de los Quien, a quienes igualmente aborrece. Sin embargo, una niña pequeña, Cindy Lou Quien, decide intentar hacer amistad con el Grinch.",
+      "poster_path": "/yCZ3xAPM5009ltBUUwPtCeWKQWy.jpg"
+    },
+    {
+      "id": 533535,
+      "title": "Deadpool & Wolverine",
+      "release_date": "2024-07-24",
+      "vote_average": 7.584,
+      "genre_ids": [
+        28,
+        35,
+        878
+      ],
+      "overview": "Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine.",
+      "poster_path": "/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg"
+    },
+    {
+      "id": 980431,
+      "title": "Avatar Aang: El último maestro del aire",
+      "release_date": "2026-07-24",
+      "vote_average": 8.9,
+      "genre_ids": [
+        16,
+        12,
+        14,
+        28
+      ],
+      "overview": "Avatar Aang, el último Maestro Aire del mundo, se entera de un antiguo poder que podría salvar a su cultura de la extinción. Con la ayuda de sus amigos, se embarca en una búsqueda global para encontrarlo antes de que caiga en las manos equivocadas y amenace con deshacer la paz por la que lo sacrificaron todo.",
+      "poster_path": "/e2VzQmZufeY3BPH0zWtIyr07Z7w.jpg"
+    },
+    {
+      "id": 99861,
+      "title": "Avengers 2: Era de Ultrón",
+      "release_date": "2015-04-22",
+      "vote_average": 7.3,
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "overview": "Cuando Tony Stark y Bruce Banner intentan poner en marcha un inactivo programa de mantenimiento de la paz llamado Ultrón, las cosas van terriblemente mal y depende de los héroes más poderosos de la Tierra evitar que el villano Ultrón lleve a cabo su terrible plan.",
+      "poster_path": "/ggyEm4OkePLo8zEdDm5Pac2fOgz.jpg"
+    },
+    {
+      "id": 11,
+      "title": "La guerra de las galaxias",
+      "release_date": "1977-05-25",
+      "vote_average": 8.207,
+      "genre_ids": [
+        12,
+        28,
+        878
+      ],
+      "overview": "La princesa Leia es capturada y retenida como rehén por las malvadas fuerzas imperiales en su afán por apoderarse del Imperio Galáctico. El audaz Luke Skywalker y el audaz capitán Han Solo se unen al encantador dúo de robots R2-D2 y C-3PO para rescatar a la bella princesa y restaurar la paz y la justicia en el Imperio.",
+      "poster_path": "/ahT4ObS7XKedQkOSpGr1wQ97aKA.jpg"
+    },
+    {
+      "id": 569094,
+      "title": "Spider-Man: A través del Spider-Verso",
+      "release_date": "2023-05-31",
+      "vote_average": 8.344,
+      "genre_ids": [
+        16,
+        28,
+        12,
+        878
+      ],
+      "overview": "Después de reunirse con Gwen Stacy, Miles Morales, el amigable Spider-Man del vecindario de tiempo completo de Brooklyn, es catapultado a través del Multiverso, donde se encuentra con un equipo de Spider-People encargado de proteger su existencia. Pero cuando los héroes chocan sobre cómo manejar una nueva amenaza, Miles se enfrenta a las otras arañas y debe redefinir lo que significa ser un héroe para poder salvar a las personas que más ama.",
+      "poster_path": "/rXhgHQmtjTIQOEDU8E2TbUFMjWM.jpg"
+    },
+    {
+      "id": 1581,
+      "title": "El descanso",
+      "release_date": "2006-12-05",
+      "vote_average": 7.1,
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "poster_path": "/eB3ASwiM7SvLClJB5cuN9eTNcFe.jpg"
+    },
+    {
+      "id": 83533,
+      "title": "Avatar: Fuego y ceniza",
+      "release_date": "2025-12-17",
+      "vote_average": 7.636,
+      "genre_ids": [
+        878,
+        12,
+        14
+      ],
+      "overview": "Devastados por la guerra contra la RDA y la perdida de su hijo mayor, Jake Sully y Neytiri se enfrentan a una nueva amenaza en Pandora: el pueblo de la ceniza, una violenta tribu Na'vi ávida de poder liderada por los despiadados Varang.",
+      "poster_path": "/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg"
+    },
+    {
+      "id": 19995,
+      "title": "Avatar",
+      "release_date": "2009-12-16",
+      "vote_average": 7.612,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "overview": "Jake Sully, un soldado parapléjico, ha sido designado para ir a la luna Pandora, habitado por una raza de humanoides extraterrestres inteligentes llamados Los Na'vi, en una misión única a través de un avatar.",
+      "poster_path": "/mYoqdIMdotduanJzZ9iPqa10E9j.jpg"
+    },
+    {
+      "id": 1275779,
+      "title": "El día de la revelación",
+      "release_date": "2026-06-10",
+      "vote_average": 7.39,
+      "genre_ids": [
+        878,
+        53
+      ],
+      "overview": "Si descubrieras que no estamos solos, si alguien te abriera los ojos y te lo demostrase, ¿te asustarías?",
+      "poster_path": "/8yQ7RDPPBlHMYdIo4ihPkHkOfnY.jpg"
+    },
+    {
+      "id": 674,
+      "title": "Harry Potter y el cáliz de fuego",
+      "release_date": "2005-11-16",
+      "vote_average": 7.8,
+      "genre_ids": [
+        12,
+        14
+      ],
+      "overview": "El Torneo de los Tres Magos llega a la escuela Hogwarts. Sin embargo, Harry Potter se convierte en un competidor, pero nunca presentó su nombre. A medida que avanza los juegos, poco a poco Harry descubre las intenciones detras de este torneo.",
+      "poster_path": "/1pv0MsSH9KwFmDqJvJ7bNoOHOZq.jpg"
+    },
+    {
+      "id": 1288445,
+      "title": "Código: Venganza",
+      "release_date": "2026-08-19",
+      "vote_average": 7.544,
+      "genre_ids": [
+        28,
+        53
+      ],
+      "overview": "Después de que su jefe multimillonario sea asesinado frente a él, el agente de seguridad Cole Reed es incriminado por el homicidio y queda al borde de la bancarrota e injusticia. Perseguido por fuerzas internacionales, Reed debe limpiar su nombre y descubrir la conspiración detrás del asesinato, en una carrera contra el tiempo con acción intensa en alta mar y entornos corporativos letales.",
+      "poster_path": "/iHPYm59D7kF8yQr03hewusoyNET.jpg"
+    },
+    {
+      "id": 324857,
+      "title": "Spider-Man: Un nuevo universo",
+      "release_date": "2018-12-06",
+      "vote_average": 8.403,
+      "genre_ids": [
+        16,
+        28,
+        12,
+        878
+      ],
+      "overview": "En un universo paralelo donde Peter Parker ha muerto, un jóven de secundaria llamado Miles Morales es el nuevo Spider-Man. Sin embargo, cuando el líder mafioso Wilson Fisk (a.k.a Kingpin) construye el \"Super Colisionador\" trae a una versión alternativa de Peter Parker que tratará de enseñarle a Miles como ser un mejor Spider-Man. Pero no será el único Spider Man en entrar a este universo, 4 versiones alternas de Spidey aparecerán y buscarán regresar a su universo antes de que toda la realidad colapse.",
+      "poster_path": "/e47p9fHR6jMrrLeoa7l5hU05vhR.jpg"
+    },
+    {
+      "id": 936075,
+      "title": "Michael",
+      "release_date": "2026-04-22",
+      "vote_average": 8.55,
+      "genre_ids": [
+        10402,
+        18
+      ],
+      "overview": "Narra la vida de Michael Jackson más allá de la música, recorriendo su trayectoria desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en un artista visionario cuya ambición creativa le impulsó a convertirse en el artista más grande del mundo.",
+      "poster_path": "/zm0KAbOjlt9eR5y7vDiL2dEOwMl.jpg"
+    },
+    {
+      "id": 453395,
+      "title": "Doctor Strange en el multiverso de la locura",
+      "release_date": "2022-05-04",
+      "vote_average": 7.212,
+      "genre_ids": [
+        14,
+        28,
+        12
+      ],
+      "overview": "Doctor Strange, además de recibir ayuda de aliados místicos nuevos y otros ya conocidos, atraviesa las alucinantes y peligrosas realidades alternativas del Multiverso para enfrentarse a un nuevo y misterioso adversario.",
+      "poster_path": "/PnF6nvTRGLWOiLpUYnJSYGOZHx.jpg"
+    },
+    {
+      "id": 557,
+      "title": "El hombre araña",
+      "release_date": "2002-05-01",
+      "vote_average": 7.364,
+      "genre_ids": [
+        28,
+        878
+      ],
+      "overview": "Cuando es mordido por una araña genéticamente modificada, un estudiante de secundaria nerd, tímido y torpe, adquiere habilidades parecidas a las de una araña que eventualmente debe usar para luchar contra el mal como un superhéroe después de que la tragedia cae sobre su familia.",
+      "poster_path": "/8eTbNzpjK9VJGu1g60j268MmXzm.jpg"
     },
     {
       "id": 70160,
@@ -541,726 +1259,19 @@
       "poster_path": "/iBCSJettKNmAfEa4qlqsj3WHyIW.jpg"
     },
     {
-      "id": 695721,
-      "title": "Los juegos del hambre: La balada de pájaros cantores y serpientes",
-      "release_date": "2023-11-15",
-      "vote_average": 6.9,
-      "genre_ids": [
-        878,
-        28,
-        12
-      ],
-      "overview": "Años antes de convertirse en el tiránico Presidente de Panem, el Coriolanus Snow de 18 años es la última esperanza de su desvaneciente linaje, la una vez orgullosa familia que había caído en desgracia en un Capitolio post-guerra. Con los décimos Juegos del Hambre aproximándose rápidamente, el joven Snow se sorprende cuando es asignado como mentor de Lucy Gray Baird, la niña tributo del empobrecido Distrito 12. Pero luego de que Lucy Gray consigue toda la atención de Panem al cantar desafiante durante la ceremonia de la cosecha, Snow piensa que podría dar vuelta su suerte. Uniendo sus instintos de espectáculo y de encontrada astucia política, la carrera de Snow y Lucy Gray para sobrevivir revelerá quién es un pájaro cantor, y quién es una víbora.",
-      "poster_path": "/z9oNYBLNa6f4MyLIkihlDSi1hxe.jpg"
-    },
-    {
-      "id": 1381071,
-      "title": "Godzilla Minus Zero",
-      "release_date": "2026-11-03",
-      "vote_average": 7.6,
-      "genre_ids": [
-        878,
-        27,
-        28
-      ],
-      "overview": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
-      "poster_path": "/8VKjocpP0EiUiUzTPWwz7TV2kWP.jpg"
-    },
-    {
-      "id": 1567605,
-      "title": "Ebenezer: Los fantasmas de Navidad",
-      "release_date": "2026-11-11",
-      "vote_average": 7.5,
-      "genre_ids": [
-        14,
-        35
-      ],
-      "overview": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención.",
-      "poster_path": "/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg"
-    },
-    {
-      "id": 278,
-      "title": "Sueño de fuga",
-      "release_date": "1994-09-23",
-      "vote_average": 8.735,
-      "genre_ids": [
-        18,
-        80
-      ],
-      "overview": "Andy Dufresne es un banquero injustamente encarcelado en la prisión de Shawshank por el asesinato de su esposa y su amante. Dentro de prisión, Andy entabla una amistad con Red, un prisionero con habilidades para conseguir cosas. Estos dos hombres encarcelados se unirán durante años, encontrando consuelo y eventual redención a través de actos de decencia común.",
-      "poster_path": "/l6V3TEoJlGh3ztAFxK2hemHfDJ2.jpg"
-    },
-    {
-      "id": 238,
-      "title": "El Padrino",
-      "release_date": "1972-03-14",
-      "vote_average": 8.7,
-      "genre_ids": [
-        18,
-        80
-      ],
-      "overview": "Don Vito Corleone es el respetado y temido jefe de una de las cinco familias de la mafia de Nueva York. Tiene cuatro hijos: una chica, Connie, y tres varones: el impulsivo Sonny, el pusilánime Freddie y Michael, que no quiere saber nada de los negocios de su padre. Cuando Corleone, siempre aconsejado por su consejero Tom Hagen, se niega a intervenir en el negocio de las drogas, el jefe de otra banda ordena su asesinato. Empieza entonces una violenta y cruenta guerra entre las familias mafiosas.",
-      "poster_path": "/ApiEfzSkrqS4m1L5a2GwWXzIiAs.jpg"
-    },
-    {
-      "id": 1616687,
-      "title": "No nos rendimos",
-      "release_date": "2026-11-11",
-      "vote_average": 6.9,
-      "genre_ids": [
-        28,
-        80,
-        53
-      ],
-      "overview": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
-      "poster_path": "/9wypfSz5OyWnew6mt5hviGw6WhM.jpg"
-    },
-    {
-      "id": 27205,
-      "title": "El Origen",
-      "release_date": "2010-07-15",
-      "vote_average": 8.4,
-      "genre_ids": [
-        28,
-        878,
-        80
-      ],
-      "overview": "Dom Cobb es un ladrón de secretos que se sumerge en los sueños de otros para extraer información. Para redimirse, debe implantar una idea en lugar de extraerla. En un viaje de sueños dentro de sueños, lucha por la redención mientras se enfrenta a sus propios demonios.",
-      "poster_path": "/xgPGDEKkBrXhPaNmwIlf8e2RCMk.jpg"
-    },
-    {
-      "id": 299536,
-      "title": "Avengers: Infinity War",
-      "release_date": "2018-04-25",
-      "vote_average": 8.247,
+      "id": 1315772,
+      "title": "Minions & Monstruos",
+      "release_date": "2026-06-24",
+      "vote_average": 7.507,
       "genre_ids": [
         12,
-        28,
-        878
-      ],
-      "overview": "Los Vengadores y sus aliados deben estar dispuestos a sacrificarlo todo para intentar derrotar al poderoso Thanos antes de que su ataque de devastación y ruina ponga fin al universo.",
-      "poster_path": "/G7GOAKUjxIjMUVKBhXOviohEB0.jpg"
-    },
-    {
-      "id": 1281331,
-      "title": "El poder de la red",
-      "release_date": "2026-10-07",
-      "vote_average": 6.857,
-      "genre_ids": [
-        18,
-        53
-      ],
-      "overview": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio.",
-      "poster_path": "/i1oqIRjI7DKhHBtJkWu1qbPDUoJ.jpg"
-    },
-    {
-      "id": 1288445,
-      "title": "Código: Venganza",
-      "release_date": "2026-08-19",
-      "vote_average": 7.568,
-      "genre_ids": [
-        28,
-        53
-      ],
-      "overview": "Después de que su jefe multimillonario sea asesinado frente a él, el agente de seguridad Cole Reed es incriminado por el homicidio y queda al borde de la bancarrota e injusticia. Perseguido por fuerzas internacionales, Reed debe limpiar su nombre y descubrir la conspiración detrás del asesinato, en una carrera contra el tiempo con acción intensa en alta mar y entornos corporativos letales.",
-      "poster_path": "/iHPYm59D7kF8yQr03hewusoyNET.jpg"
-    },
-    {
-      "id": 299534,
-      "title": "Avengers: Endgame",
-      "release_date": "2019-04-24",
-      "vote_average": 8.247,
-      "genre_ids": [
-        12,
-        878,
-        28
-      ],
-      "overview": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo.",
-      "poster_path": "/uIPTS25whXkAAfRqptuPX4y4XiS.jpg"
-    },
-    {
-      "id": 24428,
-      "title": "Avengers: Los Vengadores",
-      "release_date": "2012-04-25",
-      "vote_average": 8.087,
-      "genre_ids": [
-        878,
-        28,
-        12
-      ],
-      "overview": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro. Adaptación del cómic de Marvel \"Los Vengadores\", el legendario grupo de superhéroes formado por Ironman, Hulk, Thor y el Capitán América entre otros.",
-      "poster_path": "/cWNIua1iPA4kGyQxJGvnx7UIzoT.jpg"
-    },
-    {
-      "id": 634649,
-      "title": "Spider-Man: Sin camino a casa",
-      "release_date": "2021-12-15",
-      "vote_average": 7.944,
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "overview": "Peter Parker es desenmascarado y ya no puede separar su vida normal de los altos riesgos de ser un súper héroe. Cuando pide ayuda al Doctor Strange para recuperar su secreto, el hechizo crea un agujero en su mundo, liberando a los villanos más poderosos que han luchado con cualquier Spider-Man, en cualquier universo. Ahora Peter debe de superar su reto más grande, que no solo alterara su propio futuro pero el del multiverso, forzándolo a descubrir lo que realmente significa ser Spider-Man.",
-      "poster_path": "/9OGkKMnYgSc0TzSIErcOOiKllrK.jpg"
-    },
-    {
-      "id": 129,
-      "title": "El viaje de Chihiro",
-      "release_date": "2001-07-20",
-      "vote_average": 8.537,
-      "genre_ids": [
         16,
+        35,
         10751,
-        14,
-        12
-      ],
-      "overview": "Durante la mudanza de su familia a los suburbios, una huraña niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
-      "poster_path": "/4TfZdXABpM0j0FIyRSUQDUXxVwV.jpg"
-    },
-    {
-      "id": 671,
-      "title": "Harry Potter y la piedra filosofal",
-      "release_date": "2001-11-16",
-      "vote_average": 7.904,
-      "genre_ids": [
-        12,
         14
       ],
-      "overview": "Al cumplir los once años, Harry Potter descubre que es un mago y que es hijo de dos destacados hechiceros. Mientras estudia en la escuela Hogwarts de Magia y Hechicería, poco a poco descubre más la verdad sobre la muerte de sus padres hechiceros.",
-      "poster_path": "/hThgW1MdAS0KZIlJUwBv6csjaMI.jpg"
-    },
-    {
-      "id": 1084244,
-      "title": "Toy Story 5",
-      "release_date": "2026-06-17",
-      "vote_average": 8.23,
-      "genre_ids": [
-        16,
-        10751,
-        35,
-        12
-      ],
-      "overview": "Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.",
-      "poster_path": "/zkQmhKTszD48vEcjIfwAlqLnGSr.jpg"
-    },
-    {
-      "id": 496243,
-      "title": "Parásitos",
-      "release_date": "2019-05-30",
-      "vote_average": 8.488,
-      "genre_ids": [
-        35,
-        53,
-        18
-      ],
-      "overview": "Tanto Gi Taek como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo, empieza a recibir clases particulares en casa de Park, las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados impresivibles.",
-      "poster_path": "/j4AOjNlhvudYDijiT0lxeHAsPkk.jpg"
-    },
-    {
-      "id": 120,
-      "title": "El señor de los anillos: La comunidad del anillo",
-      "release_date": "2001-12-18",
-      "vote_average": 8.453,
-      "genre_ids": [
-        12,
-        14,
-        28
-      ],
-      "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
-      "poster_path": "/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg"
-    },
-    {
-      "id": 617126,
-      "title": "Los 4 Fantásticos: Primeros pasos",
-      "release_date": "2025-07-23",
-      "vote_average": 6.92,
-      "genre_ids": [
-        878,
-        12,
-        28
-      ],
-      "overview": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enigmático heraldo, Silver Surfer.",
-      "poster_path": "/lESwYExnRVCDscOmdvklWxZgWUp.jpg"
-    },
-    {
-      "id": 1101412,
-      "title": "Vértigo 2: Punto muerto",
-      "release_date": "2026-09-01",
-      "vote_average": 7.202,
-      "genre_ids": [
-        53
-      ],
-      "overview": "Tras sobrevivir a una experiencia extrema, un nuevo grupo de jóvenes se enfrenta a un desafío aún más peligroso en un entorno remoto en Tailandia. A cientos de metros de altura, sin escapatoria y con condiciones impredecibles, deberán luchar contra el miedo, el tiempo y sus propios límites para sobrevivir.",
-      "poster_path": "/xQlESgkDM7rczAWySdB0WBomh39.jpg"
-    },
-    {
-      "id": 1570488,
-      "title": "La razón de estar contigo: Una Navidad perfecta",
-      "release_date": "2026-11-04",
-      "vote_average": 7.01,
-      "genre_ids": [
-        35,
-        18
-      ],
-      "overview": "Cuando una emergencia médica sacude a la familia Goss, su sabio perro Winstead decide hacer todo lo posible para mantener a sus humanos unidos antes de la Nochebuena.",
-      "poster_path": "/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg"
-    },
-    {
-      "id": 603,
-      "title": "Matrix",
-      "release_date": "1999-03-31",
-      "vote_average": 8.265,
-      "genre_ids": [
-        28,
-        878
-      ],
-      "overview": "Un hacker informático aprende de misteriosos rebeldes la verdadera naturaleza de su realidad y su papel en la guerra contra sus controladores.",
-      "poster_path": "/iTeyYMmNqukMzJJyEz0LkD85dQU.jpg"
-    },
-    {
-      "id": 1294189,
-      "title": "La mangosta",
-      "release_date": "2026-10-29",
-      "vote_average": 6.645,
-      "genre_ids": [
-        28,
-        53
-      ],
-      "overview": "Acusado de un delito que no cometió y sin nada que perder, un héroe de guerra llamado Ryan «Fang» Flanagan se enfrenta a las agresivas fuerzas del orden en una persecución en coche por todo el país, con la ayuda de sus compañeros de armas y de un público comprensivo que anima su huida.",
-      "poster_path": "/2UkYw2GCXif38KoX3vDFNZnVlbi.jpg"
-    },
-    {
-      "id": 597,
-      "title": "Titanic",
-      "release_date": "1997-12-18",
-      "vote_average": 7.9,
-      "genre_ids": [
-        18,
-        10749
-      ],
-      "overview": "El romance florece entre Jack Dawson y Rose DeWitt Bukater en el esplendoroso transatlántico RMS Titanic. Su amor, como el barco, desafía las olas del destino. Pero cuando el Titanic choca con el iceberg, su historia se convierte en una épica de sacrificio y supervivencia, en la que el amor perdurará más allá de las profundidades del mar.",
-      "poster_path": "/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg"
-    },
-    {
-      "id": 1611767,
-      "title": "Rivales en la nieve",
-      "release_date": "2026-11-11",
-      "vote_average": 6.258,
-      "genre_ids": [
-        10749,
-        35
-      ],
-      "overview": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz rivalidad y la transforma en algo inesperado.",
-      "poster_path": "/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg"
-    },
-    {
-      "id": 1417668,
-      "title": "Star Wars: Starfighter",
-      "release_date": "2027-05-26",
-      "vote_average": 0,
-      "genre_ids": [
-        878,
-        12,
-        28
-      ],
-      "overview": "",
-      "poster_path": "/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg"
-    },
-    {
-      "id": 1813355,
-      "title": "Una historia de Derry",
-      "release_date": "2026-10-31",
-      "vote_average": 6.675,
-      "genre_ids": [
-        18,
-        27,
-        9648
-      ],
-      "overview": "Siglos antes de la aparición del payaso Pennywise en Derry, tres chicos nativos americanos encuentran un aterrador espíritu ancestral en el bosque.",
-      "poster_path": "/jmhkSZYcSMVw8IWiNROyWaD3Sal.jpg"
-    },
-    {
-      "id": 335984,
-      "title": "Blade Runner 2049",
-      "release_date": "2017-10-04",
-      "vote_average": 7.616,
-      "genre_ids": [
-        878,
-        18
-      ],
-      "overview": "En 2049, K es uno de los esclavos androides de la nueva serie Nexus-9 llamados replicantes. K también es un Blade Runner, un cazador de replicantes rebeldes, que termina realizando un importante descubrimiento durante una de sus misiones. Luego de ser ordenado buscar y destruir cualquier evidencia del suceso, el androide termina tras la pista de Rick Deckard, un misterioso ex Blade Runner desparecido por más de 30 años. Secuela del icónico filme de ciencia ficción de 1982, Blade Runner.",
-      "poster_path": "/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg"
-    },
-    {
-      "id": 1228834,
-      "title": "The Fix",
-      "release_date": "2026-09-10",
-      "vote_average": 5.772,
-      "genre_ids": [
-        28,
-        53
-      ],
-      "overview": "Un grupo de exoperadores de la CIA, marcados por las secuelas de la guerra en Afganistán y el abandono de su gobierno, decide embarcarse en una peligrosa e ilegal misión de rescate en Teherán. Mientras se adentran en territorio hostil, la desconfianza mutua y los fantasmas de su pasado amenazan con sabotear una operación donde la redención y la supervivencia son su única salida.",
-      "poster_path": "/5uB1PWP3QHEcgMXKChsaYmtTUkQ.jpg"
-    },
-    {
-      "id": 1101383,
-      "title": "El final de la Calle Oak",
-      "release_date": "2026-08-12",
-      "vote_average": 6.969,
-      "genre_ids": [
-        878,
-        9648,
-        53
-      ],
-      "overview": "Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.",
-      "poster_path": "/gaW5bvDp1B8gQraGFNSJNSemKwo.jpg"
-    },
-    {
-      "id": 1269325,
-      "title": "दृश्यम: आखिरी हिस्सा",
-      "release_date": "2026-10-01",
-      "vote_average": 7.935,
-      "genre_ids": [
-        80,
-        53
-      ],
-      "overview": "",
-      "poster_path": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg"
-    },
-    {
-      "id": 791523,
-      "title": "Wildwood: El bosque salvaje",
-      "release_date": "2026-10-22",
-      "vote_average": 8.458,
-      "genre_ids": [
-        16,
-        12,
-        14
-      ],
-      "overview": "Después de que su hermano bebé es secuestrado por una parvada de cuervos, la decidida adolescente Prue McKeel y su compañero Curtis Mehlberg inician una desesperada misión de rescate hacia el Bosque Impasable, un bosque encantado oculto justo más allá de Portland, Oregón.",
-      "poster_path": "/3AxfnEViGaVspgifEag5au5bVJc.jpg"
-    },
-    {
-      "id": 872585,
-      "title": "Oppenheimer",
-      "release_date": "2023-07-19",
-      "vote_average": 8.022,
-      "genre_ids": [
-        18,
-        36,
-        10752
-      ],
-      "overview": "Película sobre el físico J. Robert Oppenheimer y su papel como desarrollador de la bomba atómica. Basada en el libro 'American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer' de Kai Bird y Martin J. Sherwin.",
-      "poster_path": "/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg"
-    },
-    {
-      "id": 414906,
-      "title": "Batman",
-      "release_date": "2022-03-01",
-      "vote_average": 7.675,
-      "genre_ids": [
-        80,
-        9648,
-        53
-      ],
-      "overview": "Cuando un asesino se dirige a la élite de Gotham con una serie de maquinaciones sádicas, un rastro de pistas crípticas envía Batman a una investigación en los bajos fondos. A medida que las pruebas comienzan a acercarse a su casa y se hace evidente la magnitud de los planes del autor, Batman debe forjar nuevas relaciones, desenmascarar al culpable y hacer justicia al abuso de poder y la corrupción que durante mucho tiempo han asolado Gotham City.",
-      "poster_path": "/kOD0qxiUmSg7M5LeHNWT6KffsNQ.jpg"
-    },
-    {
-      "id": 550,
-      "title": "El club de la pelea",
-      "release_date": "1999-10-15",
-      "vote_average": 8.437,
-      "genre_ids": [
-        18,
-        53
-      ],
-      "overview": "Un hombre consumido por el insomnio y una vida sin sentido conoce a Tyler Durden, un carismático anarquista que lo arrastra a un club secreto donde el dolor despierta algo dormido. Lo que comienza como liberación pronto se convierte en una guerra contra el sistema…",
-      "poster_path": "/bI0BhpswEApC0B17RhLZtRVPZiQ.jpg"
-    },
-    {
-      "id": 533535,
-      "title": "Deadpool & Wolverine",
-      "release_date": "2024-07-24",
-      "vote_average": 7.585,
-      "genre_ids": [
-        28,
-        35,
-        878
-      ],
-      "overview": "Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine.",
-      "poster_path": "/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg"
-    },
-    {
-      "id": 807,
-      "title": "Se7en: Los Siete Pecados Capitales",
-      "release_date": "1995-09-22",
-      "vote_average": 8.383,
-      "genre_ids": [
-        80,
-        9648,
-        53
-      ],
-      "overview": "Somerset es un solitario y veterano detective a punto de retirarse que se encuentra con Mills, un joven impulsivo. Ambos investigan un particular asesinato. Es este el primero de una serie de crímenes que aluden los siete pecados capitales.",
-      "poster_path": "/4dSivge4jxozWgbD6GW2NkOYGaD.jpg"
-    },
-    {
-      "id": 1419406,
-      "title": "Operación Sombra [Shadow Edge]",
-      "release_date": "2025-08-16",
-      "vote_average": 8.362,
-      "genre_ids": [
-        28,
-        80,
-        18,
-        53
-      ],
-      "overview": "Unos astutos y traicioneros ladrones desafian a la Policía Judicial de Macao. La Policía, que se encontraba en una dura batalla, invita de nuevo al experto en rastreo Huang De Zhong, retirado desde hace muchos años, a unir fuerzas con la joven élite del Departamento de Investigación Criminal de la Policía Judicial. Bajo la colisión de las técnicas tradicionales de rastreo y la alta tecnología, la policía y los criminales luchan con ingenio y valentía, y se lanzan a un duelo entre el bien y el mal parecido al juego del gato y el ratón.",
-      "poster_path": "/wjlVzxQ0qKgrwm66nc6nRnxWJ3J.jpg"
-    },
-    {
-      "id": 772,
-      "title": "Mi pobre angelito 2: Perdido en Nueva York",
-      "release_date": "1992-11-15",
-      "vote_average": 6.802,
-      "genre_ids": [
-        35,
-        10751,
-        12
-      ],
-      "overview": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
-      "poster_path": "/48Wa6L2QzY47nWqtRCgiqYlecc9.jpg"
-    },
-    {
-      "id": 1514026,
-      "title": "Buddy",
-      "release_date": "2026-08-27",
-      "vote_average": 6.688,
-      "genre_ids": [
-        27,
-        35,
-        14
-      ],
-      "overview": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
-      "poster_path": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg"
-    },
-    {
-      "id": 1204680,
-      "title": "Coyote vs. Acme",
-      "release_date": "2026-08-20",
-      "vote_average": 8.158,
-      "genre_ids": [
-        35,
-        12,
-        10751,
-        16
-      ],
-      "overview": "Luego de que los productos Acme le fallan demasiadas veces en su tenaz búsqueda del Correcaminos, Wile E. Coyote decide contratar a un abogado especializado en vallas publicitarias para demandar a Acme Corporation.",
-      "poster_path": "/e4P8CIoffzsyjTm9e6U87Mng2CU.jpg"
-    },
-    {
-      "id": 1022103,
-      "title": "Pesadillas macabras",
-      "release_date": "2022-09-13",
-      "vote_average": 4.403,
-      "genre_ids": [
-        27
-      ],
-      "overview": "Consumida por la ansiedad y la depresión, Wanda decide participar en un estudio que induce una parálisis del sueño en los participantes. Sin embargo, la investigación toma un giro sombrío cuando todos tienen las mismas visiones y desaparecen.",
-      "poster_path": "/jjXbgYUpJMKk2oQHl7vfKdOPpky.jpg"
-    },
-    {
-      "id": 131634,
-      "title": "Los juegos del hambre: Sinsajo - Parte 2",
-      "release_date": "2015-11-18",
-      "vote_average": 6.9,
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "overview": "Katniss Everdeen (Jennifer Lawrence) se da cuenta de que ya no sólo está en juego su supervivencia, sino también el futuro. Con Panem sumida en una guerra a gran escala, Katniss tendrá que plantar cara al presidente Snow (Donald Sutherland) en el enfrentamiento final. Katniss, acompañada por un grupo de sus mejores amigos, que incluye a Gale (Liam Hemsworth), Finnick (Sam Claflin) y Peeta (Josh Hutcherson), emprende una misión con la unidad del Distrito 13, en la que arriesgan sus vidas para liberar a los ciudadanos de Panem y orquestan un intento de asesinato del presidente Snow, cada vez más obsesionado con destruirla. Las trampas mortales, los enemigos y las decisiones morales que aguardan a Katniss la pondrán en mayores aprietos que ninguna arena de Los Juegos del Hambre.",
-      "poster_path": "/bxzZnv6zxud4uAwvzABrXHYSWBh.jpg"
-    },
-    {
-      "id": 1185344,
-      "title": "La bestia bajo fuego",
-      "release_date": "2026-10-08",
-      "vote_average": 5.366,
-      "genre_ids": [
-        28,
-        53
-      ],
-      "overview": "Cuando una milicia de hostiles no identificados coordina un golpe de Estado contra Estados Unidos, el presidente debe contraatacar empleando las capacidades ofensivas —altamente clasificadas— de su limusina blindada, apodada «La Bestia».",
-      "poster_path": "/31Xvjl1aYKd7sBwUmV0VJYiIly2.jpg"
-    },
-    {
-      "id": 1078446,
-      "title": "Noche sin paz 2",
-      "release_date": "2026-12-02",
-      "vote_average": 6.6,
-      "genre_ids": [
-        28,
-        35
-      ],
-      "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-      "poster_path": "/bMGudrgP3ZVD9IPF73BYLdnrNSE.jpg"
-    },
-    {
-      "id": 1275779,
-      "title": "El día de la revelación",
-      "release_date": "2026-06-10",
-      "vote_average": 7.399,
-      "genre_ids": [
-        878,
-        53
-      ],
-      "overview": "Si descubrieras que no estamos solos, si alguien te abriera los ojos y te lo demostrase, ¿te asustarías?",
-      "poster_path": "/8yQ7RDPPBlHMYdIo4ihPkHkOfnY.jpg"
-    },
-    {
-      "id": 8871,
-      "title": "El Grinch",
-      "release_date": "2000-11-17",
-      "vote_average": 6.8,
-      "genre_ids": [
-        10751,
-        35,
-        14
-      ],
-      "overview": "Dentro de un copo de nieve existe la tierra mágica de Villa Quien. En Villa Quien, viven los Quienes, que aman la Navidad, pero justo fuera de su querida villa quien vive el Grinch. El Grinch es una criatura desagradable que odia la Navidad, y trama  robarla de los Quien, a quienes igualmente aborrece. Sin embargo, una niña pequeña, Cindy Lou Quien, decide intentar hacer amistad con el Grinch.",
-      "poster_path": "/yCZ3xAPM5009ltBUUwPtCeWKQWy.jpg"
-    },
-    {
-      "id": 680,
-      "title": "Tiempos Violentos",
-      "release_date": "1994-09-10",
-      "vote_average": 8.479,
-      "genre_ids": [
-        53,
-        80,
-        35
-      ],
-      "overview": "Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando llega la hora de trabajar, ambos deben ponerse manos a la obra. Su misión: recuperar un misterioso maletín.",
-      "poster_path": "/sjb1KYPp57GhG96Sc6WJDddP3f7.jpg"
-    },
-    {
-      "id": 122,
-      "title": "El señor de los anillos: El retorno del rey",
-      "release_date": "2003-12-17",
-      "vote_average": 8.509,
-      "genre_ids": [
-        12,
-        14,
-        28
-      ],
-      "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
-      "poster_path": "/vvxufoFLVxdA8JoCqjUGjHlTs5V.jpg"
-    },
-    {
-      "id": 980431,
-      "title": "Avatar Aang: El último maestro del aire",
-      "release_date": "2026-07-24",
-      "vote_average": 8.951,
-      "genre_ids": [
-        16,
-        12,
-        14,
-        28
-      ],
-      "overview": "Avatar Aang, el último Maestro Aire del mundo, se entera de un antiguo poder que podría salvar a su cultura de la extinción. Con la ayuda de sus amigos, se embarca en una búsqueda global para encontrarlo antes de que caiga en las manos equivocadas y amenace con deshacer la paz por la que lo sacrificaron todo.",
-      "poster_path": "/e2VzQmZufeY3BPH0zWtIyr07Z7w.jpg"
-    },
-    {
-      "id": 1457866,
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "release_date": "2026-11-25",
-      "vote_average": 7.8,
-      "genre_ids": [
-        53,
-        80
-      ],
-      "overview": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia.",
-      "poster_path": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg"
-    },
-    {
-      "id": 1422041,
-      "title": "La bola negra",
-      "release_date": "2026-09-25",
-      "vote_average": 7.9,
-      "genre_ids": [
-        18,
-        10752
-      ],
-      "overview": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
-      "poster_path": "/t1azKLExwUxKj6v6m2L535evuRa.jpg"
-    },
-    {
-      "id": 11,
-      "title": "La guerra de las galaxias",
-      "release_date": "1977-05-25",
-      "vote_average": 8.207,
-      "genre_ids": [
-        12,
-        28,
-        878
-      ],
-      "overview": "La princesa Leia es capturada y retenida como rehén por las malvadas fuerzas imperiales en su afán por apoderarse del Imperio Galáctico. El audaz Luke Skywalker y el audaz capitán Han Solo se unen al encantador dúo de robots R2-D2 y C-3PO para rescatar a la bella princesa y restaurar la paz y la justicia en el Imperio.",
-      "poster_path": "/ahT4ObS7XKedQkOSpGr1wQ97aKA.jpg"
-    },
-    {
-      "id": 1375646,
-      "title": "Zona cero",
-      "release_date": "2026-05-21",
-      "vote_average": 8.16,
-      "genre_ids": [
-        27,
-        28,
-        878
-      ],
-      "overview": "En una conferencia de biotecnología, un virus de mutación rápida se desata y el recinto queda sellado. Con el contagio en expansión y los infectados evolucionando en formas impredecibles, un grupo de sobrevivientes deberá abrirse paso en un encierro donde cada minuto cambia las reglas.",
-      "poster_path": "/slNIQVItvsy5CzW4SqSDQCuybag.jpg"
-    },
-    {
-      "id": 1234139,
-      "title": "ஜெயிலர் 2",
-      "release_date": "2026-10-14",
-      "vote_average": 7.8,
-      "genre_ids": [
-        28,
-        35,
-        18
-      ],
-      "overview": "",
-      "poster_path": "/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg"
-    },
-    {
-      "id": 1083381,
-      "title": "Backrooms: Sin salida",
-      "release_date": "2026-05-27",
-      "vote_average": 6.977,
-      "genre_ids": [
-        27,
-        9648,
-        878
-      ],
-      "overview": "Una extraña puerta aparece en el sótano de una exposición de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para salvarlo.",
-      "poster_path": "/3YTb97zytlWRWZb7HrOiEhk4e6f.jpg"
-    },
-    {
-      "id": 986056,
-      "title": "Thunderbolts*",
-      "release_date": "2025-04-30",
-      "vote_average": 7.291,
-      "genre_ids": [
-        28,
-        878,
-        12
-      ],
-      "overview": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
-      "poster_path": "/yDWU8YyFkPnlVY627QXPvct8bz9.jpg"
+      "overview": "Esta es la historia alocada, ridícula y totalmente verídica de cómo los Minions conquistaron Hollywood, se convirtieron en estrellas de cine, lo perdieron todo, desataron monstruos en el mundo y luego se unieron para intentar salvar al planeta del caos que acababan de crear.",
+      "poster_path": "/uNtBRRLNsCiCcqccv3CMWPx5Xz.jpg"
     }
   ]
 }
